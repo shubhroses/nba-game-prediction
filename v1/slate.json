@@ -1,82 +1,6 @@
 {
   "games": [
     {
-      "away": "ORL",
-      "commence_time": "2026-11-28T22:10:00Z",
-      "elo": {
-        "p_home": 0.372
-      },
-      "home": "WAS",
-      "id": "2f2c60fafdc3fd106d71517a9de4f2b1",
-      "line": {
-        "books": [
-          "BetMGM",
-          "BetOnline.ag",
-          "BetRivers",
-          "BetUS",
-          "Bovada",
-          "DraftKings",
-          "FanDuel",
-          "LowVig.ag",
-          "MyBookie.ag"
-        ],
-        "captured_at": "2026-11-28T20:14:46Z",
-        "hi": 0.4015,
-        "lo": 0.389,
-        "n": 9,
-        "p_home": 0.3985
-      },
-      "open": {
-        "at": "2026-11-28T02:19:16Z",
-        "p_home": 0.39
-      },
-      "points_rest": {
-        "home_court": 1.03,
-        "margin": -2.4,
-        "p_home": 0.4173,
-        "rating_edge": -3.43,
-        "rest_edge": 0.0
-      }
-    },
-    {
-      "away": "BKN",
-      "commence_time": "2026-11-28T23:10:00Z",
-      "elo": {
-        "p_home": 0.7348
-      },
-      "home": "CHA",
-      "id": "a05c295062d5e2b8e9fa633c2797880e",
-      "line": {
-        "books": [
-          "BetMGM",
-          "BetOnline.ag",
-          "BetRivers",
-          "BetUS",
-          "Bovada",
-          "DraftKings",
-          "FanDuel",
-          "LowVig.ag",
-          "MyBookie.ag"
-        ],
-        "captured_at": "2026-11-28T20:14:46Z",
-        "hi": 0.7113,
-        "lo": 0.692,
-        "n": 9,
-        "p_home": 0.7002
-      },
-      "open": {
-        "at": "2026-11-28T02:19:16Z",
-        "p_home": 0.6732
-      },
-      "points_rest": {
-        "home_court": 1.19,
-        "margin": 8.39,
-        "p_home": 0.7672,
-        "rating_edge": 5.18,
-        "rest_edge": 2.02
-      }
-    },
-    {
       "away": "IND",
       "commence_time": "2026-11-29T01:10:00Z",
       "elo": {
@@ -96,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
-        "hi": 0.4908,
+        "captured_at": "2026-11-28T23:13:23Z",
+        "hi": 0.478,
         "lo": 0.4675,
         "n": 9,
-        "p_home": 0.4778
+        "p_home": 0.4726
       },
       "open": {
         "at": "2026-11-28T02:19:16Z",
@@ -134,11 +58,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
-        "hi": 0.1866,
-        "lo": 0.1501,
+        "captured_at": "2026-11-28T23:13:23Z",
+        "hi": 0.1822,
+        "lo": 0.1451,
         "n": 9,
-        "p_home": 0.165
+        "p_home": 0.1664
       },
       "open": {
         "at": "2026-11-28T02:19:16Z",
@@ -172,15 +96,91 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
+        "captured_at": "2026-11-28T23:13:23Z",
         "hi": 0.8403,
-        "lo": 0.8134,
+        "lo": 0.8178,
         "n": 9,
         "p_home": 0.8336
       },
       "open": {
         "at": "2026-11-28T10:13:54Z",
         "p_home": 0.8016
+      },
+      "points_rest": null
+    },
+    {
+      "away": "MIA",
+      "commence_time": "2026-11-29T20:40:00Z",
+      "elo": {
+        "p_home": 0.5259
+      },
+      "home": "CLE",
+      "id": "4bd283b56c39833be76560b01ffa13a4",
+      "line": {
+        "books": [
+          "BetMGM",
+          "BetRivers",
+          "DraftKings",
+          "FanDuel"
+        ],
+        "captured_at": "2026-11-28T23:13:23Z",
+        "hi": 0.5366,
+        "lo": 0.5247,
+        "n": 4,
+        "p_home": 0.5318
+      },
+      "open": {
+        "at": "2026-11-28T23:13:23Z",
+        "p_home": 0.5318
+      },
+      "points_rest": null
+    },
+    {
+      "away": "LAL",
+      "commence_time": "2026-11-29T21:10:00Z",
+      "elo": {
+        "p_home": 0.4314
+      },
+      "home": "MEM",
+      "id": "26e59e2a8b2f6c27e65521cc6c575071",
+      "line": {
+        "books": [],
+        "captured_at": "2026-11-28T23:13:23Z",
+        "hi": 0.3723,
+        "lo": 0.3723,
+        "n": 1,
+        "p_home": 0.3723
+      },
+      "open": {
+        "at": "2026-11-28T23:13:23Z",
+        "p_home": 0.3723
+      },
+      "points_rest": null
+    },
+    {
+      "away": "BOS",
+      "commence_time": "2026-11-29T21:10:00Z",
+      "elo": {
+        "p_home": 0.6776
+      },
+      "home": "SAS",
+      "id": "ebe57bacdd38a77e9b672e58528b0fce",
+      "line": {
+        "books": [
+          "BetMGM",
+          "BetRivers",
+          "DraftKings",
+          "FanDuel"
+        ],
+        "captured_at": "2026-11-28T23:13:23Z",
+        "hi": 0.6416,
+        "lo": 0.6379,
+        "n": 4,
+        "p_home": 0.6394
+      },
+      "open": {
+        "at": "2026-11-28T23:13:23Z",
+        "p_home": 0.6394
       },
       "points_rest": null
     },
@@ -198,7 +198,7 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
+        "captured_at": "2026-11-28T23:13:23Z",
         "hi": 0.4961,
         "lo": 0.4818,
         "n": 3,
@@ -224,7 +224,7 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
+        "captured_at": "2026-11-28T23:13:23Z",
         "hi": 0.268,
         "lo": 0.26,
         "n": 3,
@@ -250,9 +250,9 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
+        "captured_at": "2026-11-28T23:13:23Z",
         "hi": 0.3896,
-        "lo": 0.3639,
+        "lo": 0.3589,
         "n": 3,
         "p_home": 0.3719
       },
@@ -276,7 +276,7 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-28T20:14:46Z",
+        "captured_at": "2026-11-28T23:13:23Z",
         "hi": 0.6773,
         "lo": 0.6533,
         "n": 3,
@@ -289,13 +289,13 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-11-28T20:14:46Z",
+  "generated_at": "2026-11-28T23:13:23Z",
   "models": {
     "predictions_day": "2026-11-28",
     "results_through": "2026-11-27",
     "status": "ok"
   },
-  "next_due": "2026-11-28T18:10-05:00",
+  "next_due": "2026-11-28T21:10-05:00",
   "recent_results": [
     {
       "away": "CHA",
@@ -1797,6 +1797,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-11-28T15:10-05:00",
+  "slot": "2026-11-28T18:10-05:00",
   "sport": "basketball_nba"
 }
