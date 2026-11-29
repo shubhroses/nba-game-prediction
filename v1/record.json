@@ -1,7 +1,7 @@
 {
   "baseline_home": {
-    "games": 281,
-    "wins": 144
+    "games": 286,
+    "wins": 147
   },
   "by_day": [
     {
@@ -817,13 +817,35 @@
         "toss_ups": 0,
         "wins": 6
       }
+    },
+    {
+      "day": "2026-11-28",
+      "elo": {
+        "losses": 2,
+        "not_graded": 1,
+        "toss_ups": 0,
+        "wins": 2
+      },
+      "games": 5,
+      "market": {
+        "losses": 3,
+        "not_graded": 0,
+        "toss_ups": 0,
+        "wins": 2
+      },
+      "points_rest": {
+        "losses": 2,
+        "not_graded": 1,
+        "toss_ups": 0,
+        "wins": 2
+      }
     }
   ],
   "elo": {
-    "accuracy": 0.6396,
+    "accuracy": 0.6368,
     "accuracy_interval": [
-      0.5705,
-      0.7034
+      0.5683,
+      0.7002
     ],
     "bands": [
       {
@@ -834,20 +856,20 @@
       },
       {
         "band": "60-69",
-        "games": 60,
-        "mean_p_favorite": 0.652,
-        "wins": 33
+        "games": 62,
+        "mean_p_favorite": 0.6512,
+        "wins": 35
       },
       {
         "band": "70-79",
-        "games": 62,
-        "mean_p_favorite": 0.7477,
+        "games": 63,
+        "mean_p_favorite": 0.7475,
         "wins": 40
       },
       {
         "band": "80-89",
-        "games": 31,
-        "mean_p_favorite": 0.8522,
+        "games": 32,
+        "mean_p_favorite": 0.8507,
         "wins": 29
       },
       {
@@ -879,33 +901,44 @@
         "p_favorite": 0.8196
       },
       {
-        "away": "UTA",
-        "away_pts": 132,
-        "commence_time": "2026-11-18T03:41:00Z",
-        "favorite": "LAC",
-        "home": "LAC",
-        "home_pts": 107,
-        "id": "e7343c795f16a5a2a6fd93dbc58499a6",
-        "p_favorite": 0.7965
+        "away": "OKC",
+        "away_pts": 111,
+        "commence_time": "2026-11-29T01:11:00Z",
+        "favorite": "OKC",
+        "home": "MIL",
+        "home_pts": 119,
+        "id": "638cefeed67cdd691e1686e024981563",
+        "p_favorite": 0.8038
       }
     ],
-    "brier": 0.2158,
+    "brier": 0.2186,
     "brier_against_market": {
-      "difference": 0.0161,
-      "games": 206,
+      "difference": 0.015,
+      "games": 210,
       "interval": [
-        0.0043,
-        0.0282
+        0.0034,
+        0.0271
       ]
     },
-    "games": 197,
+    "games": 201,
     "late": 0,
-    "log_loss": 0.6145,
-    "losses": 71,
-    "not_graded": 75,
+    "log_loss": 0.6213,
+    "losses": 73,
+    "not_graded": 76,
     "picks_against_market": {
-      "differ": 15,
+      "differ": 16,
       "latest": [
+        {
+          "away": "IND",
+          "away_pts": 107,
+          "commence_time": "2026-11-29T01:11:00Z",
+          "home": "CHI",
+          "home_pts": 108,
+          "id": "1ef1f5b9c8c88c584772f64a0d9a9435",
+          "market_pick": "IND",
+          "pick": "CHI",
+          "right": "model"
+        },
         {
           "away": "MEM",
           "away_pts": 117,
@@ -1004,57 +1037,46 @@
           "market_pick": "CLE",
           "pick": "OKC",
           "right": "model"
-        },
-        {
-          "away": "MEM",
-          "away_pts": 123,
-          "commence_time": "2026-10-26T01:11:00Z",
-          "home": "SAC",
-          "home_pts": 112,
-          "id": "dcc4a1c7f0427d8e1b2ee7d3f1d48e8a",
-          "market_pick": "MEM",
-          "pick": "SAC",
-          "right": "market"
         }
       ],
       "market_right": 11,
-      "model_right": 4
+      "model_right": 5
     },
     "toss_ups": 9,
-    "wins": 126,
-    "with_line": 206
+    "wins": 128,
+    "with_line": 210
   },
-  "games": 281,
+  "games": 286,
   "market": {
-    "accuracy": 0.6981,
+    "accuracy": 0.6926,
     "accuracy_interval": [
-      0.6403,
-      0.7502
+      0.6352,
+      0.7446
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 69,
-        "mean_p_favorite": 0.5588,
+        "games": 70,
+        "mean_p_favorite": 0.5583,
         "wins": 40
       },
       {
         "band": "60-69",
-        "games": 79,
-        "mean_p_favorite": 0.6418,
-        "wins": 49
+        "games": 80,
+        "mean_p_favorite": 0.6413,
+        "wins": 50
       },
       {
         "band": "70-79",
-        "games": 74,
-        "mean_p_favorite": 0.7453,
+        "games": 75,
+        "mean_p_favorite": 0.7447,
         "wins": 56
       },
       {
         "band": "80-89",
-        "games": 41,
-        "mean_p_favorite": 0.8431,
-        "wins": 38
+        "games": 43,
+        "mean_p_favorite": 0.8427,
+        "wins": 39
       },
       {
         "band": "90+",
@@ -1075,6 +1097,16 @@
         "p_favorite": 0.8822
       },
       {
+        "away": "OKC",
+        "away_pts": 111,
+        "commence_time": "2026-11-29T01:11:00Z",
+        "favorite": "OKC",
+        "home": "MIL",
+        "home_pts": 119,
+        "id": "638cefeed67cdd691e1686e024981563",
+        "p_favorite": 0.8336
+      },
+      {
         "away": "BOS",
         "away_pts": 96,
         "commence_time": "2026-11-22T03:11:00Z",
@@ -1083,56 +1115,46 @@
         "home_pts": 97,
         "id": "b754a1bf84af81d45d4a3a16398daa44",
         "p_favorite": 0.8262
-      },
-      {
-        "away": "UTA",
-        "away_pts": 109,
-        "commence_time": "2026-11-19T03:11:00Z",
-        "favorite": "LAL",
-        "home": "LAL",
-        "home_pts": 97,
-        "id": "2adabff2dca8b2ed4b39540a6a25ffb2",
-        "p_favorite": 0.8162
       }
     ],
-    "brier": 0.1985,
-    "games": 265,
-    "log_loss": 0.5799,
-    "losses": 80,
+    "brier": 0.2008,
+    "games": 270,
+    "log_loss": 0.5853,
+    "losses": 83,
     "not_graded": 0,
     "toss_ups": 16,
-    "wins": 185,
-    "with_line": 281
+    "wins": 187,
+    "with_line": 286
   },
   "points_rest": {
-    "accuracy": 0.6548,
+    "accuracy": 0.6517,
     "accuracy_interval": [
-      0.586,
-      0.7177
+      0.5836,
+      0.7142
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 43,
-        "mean_p_favorite": 0.5605,
-        "wins": 24
+        "games": 44,
+        "mean_p_favorite": 0.561,
+        "wins": 25
       },
       {
         "band": "60-69",
-        "games": 68,
-        "mean_p_favorite": 0.6518,
-        "wins": 37
+        "games": 69,
+        "mean_p_favorite": 0.6517,
+        "wins": 38
       },
       {
         "band": "70-79",
-        "games": 51,
-        "mean_p_favorite": 0.7473,
+        "games": 52,
+        "mean_p_favorite": 0.7477,
         "wins": 35
       },
       {
         "band": "80-89",
-        "games": 27,
-        "mean_p_favorite": 0.845,
+        "games": 28,
+        "mean_p_favorite": 0.8452,
         "wins": 25
       },
       {
@@ -1143,6 +1165,16 @@
       }
     ],
     "biggest_upsets": [
+      {
+        "away": "OKC",
+        "away_pts": 111,
+        "commence_time": "2026-11-29T01:11:00Z",
+        "favorite": "OKC",
+        "home": "MIL",
+        "home_pts": 119,
+        "id": "638cefeed67cdd691e1686e024981563",
+        "p_favorite": 0.8491
+      },
       {
         "away": "OKC",
         "away_pts": 96,
@@ -1162,35 +1194,36 @@
         "home_pts": 106,
         "id": "6669b911691463c669a5c10574742e8e",
         "p_favorite": 0.8087
-      },
-      {
-        "away": "GSW",
-        "away_pts": 134,
-        "commence_time": "2026-10-27T02:10:55Z",
-        "favorite": "DEN",
-        "home": "DEN",
-        "home_pts": 114,
-        "id": "d7f8398941d7c90befa60f35876a3ae7",
-        "p_favorite": 0.7787
       }
     ],
-    "brier": 0.2113,
+    "brier": 0.2149,
     "brier_against_market": {
-      "difference": 0.0116,
-      "games": 206,
+      "difference": 0.0114,
+      "games": 210,
       "interval": [
-        0.0005,
-        0.0228
+        0.0003,
+        0.0225
       ]
     },
-    "games": 197,
+    "games": 201,
     "late": 0,
-    "log_loss": 0.6043,
-    "losses": 68,
-    "not_graded": 75,
+    "log_loss": 0.6134,
+    "losses": 70,
+    "not_graded": 76,
     "picks_against_market": {
-      "differ": 13,
+      "differ": 14,
       "latest": [
+        {
+          "away": "IND",
+          "away_pts": 107,
+          "commence_time": "2026-11-29T01:11:00Z",
+          "home": "CHI",
+          "home_pts": 108,
+          "id": "1ef1f5b9c8c88c584772f64a0d9a9435",
+          "market_pick": "IND",
+          "pick": "CHI",
+          "right": "model"
+        },
         {
           "away": "OKC",
           "away_pts": 113,
@@ -1289,25 +1322,14 @@
           "market_pick": "BOS",
           "pick": "NYK",
           "right": "market"
-        },
-        {
-          "away": "ATL",
-          "away_pts": 128,
-          "commence_time": "2026-10-23T23:13:00Z",
-          "home": "CHA",
-          "home_pts": 81,
-          "id": "fd0625e5807950edc0d2d31772639859",
-          "market_pick": "ATL",
-          "pick": "CHA",
-          "right": "market"
         }
       ],
       "market_right": 9,
-      "model_right": 4
+      "model_right": 5
     },
     "toss_ups": 9,
-    "wins": 129,
-    "with_line": 206
+    "wins": 131,
+    "with_line": 210
   },
   "schema": 1,
   "since": "2026-10-20",
