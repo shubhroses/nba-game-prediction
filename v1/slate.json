@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
-        "hi": 0.5157,
+        "captured_at": "2026-11-29T14:14:07Z",
+        "hi": 0.5144,
         "lo": 0.4738,
         "n": 9,
-        "p_home": 0.4895
+        "p_home": 0.4934
       },
       "open": {
         "at": "2026-11-28T23:13:23Z",
@@ -58,11 +58,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
-        "hi": 0.4162,
-        "lo": 0.3896,
+        "captured_at": "2026-11-29T14:14:07Z",
+        "hi": 0.3846,
+        "lo": 0.3571,
         "n": 9,
-        "p_home": 0.3931
+        "p_home": 0.3711
       },
       "open": {
         "at": "2026-11-28T23:13:23Z",
@@ -96,11 +96,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.6386,
-        "lo": 0.628,
+        "lo": 0.6232,
         "n": 9,
-        "p_home": 0.6348
+        "p_home": 0.6341
       },
       "open": {
         "at": "2026-11-28T23:13:23Z",
@@ -134,11 +134,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.3768,
-        "lo": 0.3483,
+        "lo": 0.3529,
         "n": 9,
-        "p_home": 0.3555
+        "p_home": 0.3571
       },
       "open": {
         "at": "2026-11-29T02:21:03Z",
@@ -172,11 +172,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.7917,
-        "lo": 0.7829,
+        "lo": 0.7776,
         "n": 9,
-        "p_home": 0.7853
+        "p_home": 0.7867
       },
       "open": {
         "at": "2026-11-29T02:21:03Z",
@@ -210,8 +210,8 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
-        "hi": 0.6411,
+        "captured_at": "2026-11-29T14:14:07Z",
+        "hi": 0.6386,
         "lo": 0.6232,
         "n": 9,
         "p_home": 0.6298
@@ -248,11 +248,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
-        "hi": 0.6809,
+        "captured_at": "2026-11-29T14:14:07Z",
+        "hi": 0.6728,
         "lo": 0.6386,
         "n": 9,
-        "p_home": 0.6751
+        "p_home": 0.6674
       },
       "open": {
         "at": "2026-11-29T02:21:03Z",
@@ -286,7 +286,7 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.4112,
         "lo": 0.3936,
         "n": 9,
@@ -324,11 +324,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
-        "hi": 0.593,
-        "lo": 0.5711,
+        "captured_at": "2026-11-29T14:14:07Z",
+        "hi": 0.5859,
+        "lo": 0.5758,
         "n": 9,
-        "p_home": 0.5783
+        "p_home": 0.5793
       },
       "open": {
         "at": "2026-11-29T02:21:03Z",
@@ -362,11 +362,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
-        "hi": 0.2797,
-        "lo": 0.2663,
+        "captured_at": "2026-11-29T14:14:07Z",
+        "hi": 0.26,
+        "lo": 0.2457,
         "n": 9,
-        "p_home": 0.271
+        "p_home": 0.249
       },
       "open": {
         "at": "2026-11-29T02:21:03Z",
@@ -390,15 +390,16 @@
       "id": "9a5909940102f54ed4492ad19236373b",
       "line": {
         "books": [
+          "BetMGM",
           "BetRivers",
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.4961,
-        "lo": 0.4828,
-        "n": 3,
-        "p_home": 0.4909
+        "lo": 0.4778,
+        "n": 4,
+        "p_home": 0.4869
       },
       "open": {
         "at": "2026-11-28T10:13:54Z",
@@ -416,14 +417,15 @@
       "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
       "line": {
         "books": [
+          "BetMGM",
           "BetRivers",
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.268,
         "lo": 0.2663,
-        "n": 3,
+        "n": 4,
         "p_home": 0.2668
       },
       "open": {
@@ -442,15 +444,16 @@
       "id": "660e53501179ad96e6e960f9b259529e",
       "line": {
         "books": [
+          "BetMGM",
           "BetRivers",
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.3896,
         "lo": 0.3639,
-        "n": 3,
-        "p_home": 0.3719
+        "n": 4,
+        "p_home": 0.3739
       },
       "open": {
         "at": "2026-11-28T10:13:54Z",
@@ -468,15 +471,16 @@
       "id": "c831f17ecf92e2899770e70dd077daad",
       "line": {
         "books": [
+          "BetMGM",
           "BetRivers",
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-11-29T10:14:42Z",
+        "captured_at": "2026-11-29T14:14:07Z",
         "hi": 0.6773,
         "lo": 0.6636,
-        "n": 3,
-        "p_home": 0.6659
+        "n": 4,
+        "p_home": 0.6678
       },
       "open": {
         "at": "2026-11-28T10:13:54Z",
@@ -485,13 +489,13 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-11-29T10:14:42Z",
+  "generated_at": "2026-11-29T14:14:07Z",
   "models": {
     "predictions_day": "2026-11-29",
     "results_through": "2026-11-28",
     "status": "ok"
   },
-  "next_due": "2026-11-29T09:10-05:00",
+  "next_due": "2026-11-29T12:10-05:00",
   "recent_results": [
     {
       "away": "MIL",
@@ -1874,6 +1878,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-11-29T05:10-05:00",
+  "slot": "2026-11-29T09:10-05:00",
   "sport": "basketball_nba"
 }
