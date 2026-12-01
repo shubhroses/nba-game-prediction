@@ -1,0 +1,205 @@
+{
+  "code_commit": "8bb93f94ff80aed01f76833a5cd9feaed0ff2550",
+  "day": "2026-12-01",
+  "games": [
+    {
+      "away": "MEM",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "elo": {
+        "away_rating": 1508,
+        "home_court": 40,
+        "home_rating": 1562,
+        "p_home": 0.6321
+      },
+      "home": "PHI",
+      "id": "3247d10b995acdf0f33dcc9a9a41b199",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.6735,
+        "lo": 0.6461,
+        "n": 5,
+        "p_home": 0.662
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.03,
+        "margin": 0.8,
+        "p_home": 0.5276,
+        "rating_edge": -0.23,
+        "rest_edge": 0.0
+      }
+    },
+    {
+      "away": "IND",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "elo": {
+        "away_rating": 1362,
+        "home_court": 40,
+        "home_rating": 1534,
+        "p_home": 0.7721
+      },
+      "home": "CLE",
+      "id": "968478b41b6e76e76d67c222a52b2506",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.595,
+        "lo": 0.5784,
+        "n": 5,
+        "p_home": 0.5884
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.03,
+        "margin": 6.49,
+        "p_home": 0.7136,
+        "rating_edge": 5.46,
+        "rest_edge": 0.0
+      }
+    },
+    {
+      "away": "ATL",
+      "commence_time": "2026-12-02T00:40:00Z",
+      "elo": {
+        "away_rating": 1594,
+        "home_court": 40,
+        "home_rating": 1572,
+        "p_home": 0.5259
+      },
+      "home": "MIA",
+      "id": "9624072633d6831ccec878409de3e7f8",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.5784,
+        "lo": 0.5426,
+        "n": 5,
+        "p_home": 0.5527
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.03,
+        "margin": 0.04,
+        "p_home": 0.5012,
+        "rating_edge": -0.67,
+        "rest_edge": -0.32
+      }
+    },
+    {
+      "away": "NYK",
+      "commence_time": "2026-12-02T01:10:00Z",
+      "elo": {
+        "away_rating": 1657,
+        "home_court": 40,
+        "home_rating": 1420,
+        "p_home": 0.2434
+      },
+      "home": "CHI",
+      "id": "0afc051c7af2551d2155356da71536b6",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.2827,
+        "lo": 0.2585,
+        "n": 5,
+        "p_home": 0.2782
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.15,
+        "margin": -6.73,
+        "p_home": 0.2796,
+        "rating_edge": -8.2,
+        "rest_edge": 0.32
+      }
+    },
+    {
+      "away": "LAC",
+      "commence_time": "2026-12-02T02:10:00Z",
+      "elo": {
+        "away_rating": 1414,
+        "home_court": 40,
+        "home_rating": 1510,
+        "p_home": 0.6863
+      },
+      "home": "PHX",
+      "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.6889,
+        "lo": 0.6667,
+        "n": 5,
+        "p_home": 0.672
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.24,
+        "margin": 4.62,
+        "p_home": 0.6559,
+        "rating_edge": 3.38,
+        "rest_edge": 0.0
+      }
+    },
+    {
+      "away": "UTA",
+      "commence_time": "2026-12-02T03:10:00Z",
+      "elo": {
+        "away_rating": 1349,
+        "home_court": 40,
+        "home_rating": 1472,
+        "p_home": 0.7188
+      },
+      "home": "GSW",
+      "id": "91ed2dba95756398ec7febd3bf857aab",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.628,
+        "lo": 0.6158,
+        "n": 4,
+        "p_home": 0.6185
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.03,
+        "margin": 5.15,
+        "p_home": 0.6727,
+        "rating_edge": 4.44,
+        "rest_edge": -0.32
+      }
+    },
+    {
+      "away": "MIN",
+      "commence_time": "2026-12-02T04:10:00Z",
+      "elo": {
+        "away_rating": 1622,
+        "home_court": 40,
+        "home_rating": 1613,
+        "p_home": 0.5445
+      },
+      "home": "POR",
+      "id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "market": {
+        "at": "2026-12-01T02:28:31Z",
+        "hi": 0.5867,
+        "lo": 0.5538,
+        "n": 4,
+        "p_home": 0.5663
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.03,
+        "margin": 0.24,
+        "p_home": 0.5083,
+        "rating_edge": -0.79,
+        "rest_edge": 0.0
+      }
+    }
+  ],
+  "parameters": {
+    "elo": "6b406fa7bf2c09456b3cdb348baa1370b1a6b094dc8c1e1a98471d4e36333b59",
+    "points_rest": "35aa82ba31018cb334985b17912f3bac189f153f501bf773e254a3164c84d146"
+  },
+  "published_at": "2026-12-01T10:21:10Z",
+  "reasons": [],
+  "results_through": "2026-11-30",
+  "schema": 1,
+  "sport": "basketball_nba",
+  "status": "ok"
+}
