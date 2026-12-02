@@ -1,80 +1,64 @@
 {
   "games": [
     {
-      "away": "UTA",
-      "commence_time": "2026-12-02T03:10:00Z",
+      "away": "MEM",
+      "commence_time": "2026-12-03T00:10:00Z",
       "elo": {
-        "p_home": 0.7188
+        "p_home": 0.7199
       },
-      "home": "GSW",
-      "id": "91ed2dba95756398ec7febd3bf857aab",
+      "home": "DET",
+      "id": "3b94066b7b4f0aebb4edf86db90eedfe",
       "line": {
         "books": [
-          "BetMGM",
           "BetOnline.ag",
           "BetRivers",
-          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
-        "hi": 0.6361,
-        "lo": 0.609,
-        "n": 9,
-        "p_home": 0.6286
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.7065,
+        "lo": 0.6954,
+        "n": 7,
+        "p_home": 0.696
       },
       "open": {
-        "at": "2026-12-01T02:28:31Z",
-        "p_home": 0.6185
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.696
       },
-      "points_rest": {
-        "home_court": 1.03,
-        "margin": 5.15,
-        "p_home": 0.6727,
-        "rating_edge": 4.44,
-        "rest_edge": -0.32
-      }
+      "points_rest": null
     },
     {
-      "away": "MIN",
-      "commence_time": "2026-12-02T04:10:00Z",
+      "away": "DEN",
+      "commence_time": "2026-12-03T00:10:00Z",
       "elo": {
-        "p_home": 0.5445
+        "p_home": 0.5869
       },
-      "home": "POR",
-      "id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "home": "PHI",
+      "id": "553f927b33101f213f02080af0b0aa8f",
       "line": {
         "books": [
-          "BetMGM",
           "BetOnline.ag",
           "BetRivers",
-          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
-        "hi": 0.6078,
-        "lo": 0.5919,
-        "n": 9,
-        "p_home": 0.601
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.3364,
+        "lo": 0.3213,
+        "n": 7,
+        "p_home": 0.3326
       },
       "open": {
-        "at": "2026-12-01T02:28:31Z",
-        "p_home": 0.5663
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.3326
       },
-      "points_rest": {
-        "home_court": 1.03,
-        "margin": 0.24,
-        "p_home": 0.5083,
-        "rating_edge": -0.79,
-        "rest_edge": 0.0
-      }
+      "points_rest": null
     },
     {
       "away": "CHA",
@@ -86,22 +70,31 @@
       "id": "5facc89070f97fbf6de9a946d1560265",
       "line": {
         "books": [
+          "BetOnline.ag",
           "BetRivers",
           "Bovada",
           "DraftKings",
-          "FanDuel"
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
-        "hi": 0.8345,
-        "lo": 0.8176,
-        "n": 4,
-        "p_home": 0.827
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.8296,
+        "lo": 0.8178,
+        "n": 7,
+        "p_home": 0.8235
       },
       "open": {
         "at": "2026-12-02T02:28:41Z",
         "p_home": 0.827
       },
-      "points_rest": null
+      "points_rest": {
+        "home_court": 1.01,
+        "margin": 8.55,
+        "p_home": 0.7712,
+        "rating_edge": 7.54,
+        "rest_edge": 0.0
+      }
     },
     {
       "away": "BKN",
@@ -113,20 +106,151 @@
       "id": "08eea00093454e2dd82966653810392e",
       "line": {
         "books": [
+          "BetOnline.ag",
           "BetRivers",
           "Bovada",
           "DraftKings",
-          "FanDuel"
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
-        "hi": 0.8219,
-        "lo": 0.7963,
-        "n": 4,
-        "p_home": 0.8109
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.835,
+        "lo": 0.8046,
+        "n": 7,
+        "p_home": 0.8244
       },
       "open": {
         "at": "2026-12-02T02:28:41Z",
         "p_home": 0.8109
+      },
+      "points_rest": {
+        "home_court": 1.28,
+        "margin": 12.07,
+        "p_home": 0.8528,
+        "rating_edge": 10.47,
+        "rest_edge": 0.32
+      }
+    },
+    {
+      "away": "NYK",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "elo": {
+        "p_home": 0.1908
+      },
+      "home": "MIL",
+      "id": "4e780cd917acc3de4a557ee4e415de25",
+      "line": {
+        "books": [
+          "BetOnline.ag",
+          "BetRivers",
+          "Bovada",
+          "DraftKings",
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
+        ],
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.2705,
+        "lo": 0.248,
+        "n": 7,
+        "p_home": 0.2668
+      },
+      "open": {
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.2668
+      },
+      "points_rest": null
+    },
+    {
+      "away": "IND",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "elo": {
+        "p_home": 0.7974
+      },
+      "home": "ATL",
+      "id": "d89cd439ff435e1db83d44923cf86a8b",
+      "line": {
+        "books": [
+          "BetMGM",
+          "BetOnline.ag",
+          "BetRivers",
+          "Bovada",
+          "DraftKings",
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
+        ],
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.6839,
+        "lo": 0.6697,
+        "n": 8,
+        "p_home": 0.6732
+      },
+      "open": {
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.6732
+      },
+      "points_rest": null
+    },
+    {
+      "away": "TOR",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "elo": {
+        "p_home": 0.8002
+      },
+      "home": "SAS",
+      "id": "f25c768a00d5a173b1e5e22a7176427c",
+      "line": {
+        "books": [
+          "BetMGM",
+          "BetOnline.ag",
+          "BetRivers",
+          "Bovada",
+          "DraftKings",
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
+        ],
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.8437,
+        "lo": 0.8178,
+        "n": 8,
+        "p_home": 0.8311
+      },
+      "open": {
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.8311
+      },
+      "points_rest": null
+    },
+    {
+      "away": "LAL",
+      "commence_time": "2026-12-03T01:10:00Z",
+      "elo": {
+        "p_home": 0.252
+      },
+      "home": "NOP",
+      "id": "f2b7cc0c36071ee24feaa580d5eb84d5",
+      "line": {
+        "books": [
+          "BetOnline.ag",
+          "BetRivers",
+          "Bovada",
+          "DraftKings",
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
+        ],
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.2442,
+        "lo": 0.2224,
+        "n": 7,
+        "p_home": 0.2381
+      },
+      "open": {
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.2381
       },
       "points_rest": null
     },
@@ -140,20 +264,89 @@
       "id": "f329f72e7960849140f1eff6f520faec",
       "line": {
         "books": [
+          "BetOnline.ag",
           "BetRivers",
           "Bovada",
           "DraftKings",
-          "FanDuel"
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
-        "hi": 0.5222,
-        "lo": 0.5,
-        "n": 4,
-        "p_home": 0.5098
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.5274,
+        "lo": 0.5105,
+        "n": 7,
+        "p_home": 0.5156
       },
       "open": {
         "at": "2026-12-02T02:28:41Z",
         "p_home": 0.5098
+      },
+      "points_rest": {
+        "home_court": 1.09,
+        "margin": 1.14,
+        "p_home": 0.5395,
+        "rating_edge": 0.05,
+        "rest_edge": 0.0
+      }
+    },
+    {
+      "away": "SAC",
+      "commence_time": "2026-12-03T02:10:00Z",
+      "elo": {
+        "p_home": 0.7974
+      },
+      "home": "PHX",
+      "id": "be2d10da3652e53c2cbb8a42c29a9e3e",
+      "line": {
+        "books": [
+          "BetOnline.ag",
+          "BetRivers",
+          "Bovada",
+          "DraftKings",
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
+        ],
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.7867,
+        "lo": 0.7664,
+        "n": 7,
+        "p_home": 0.7706
+      },
+      "open": {
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.7706
+      },
+      "points_rest": null
+    },
+    {
+      "away": "MIN",
+      "commence_time": "2026-12-03T03:40:00Z",
+      "elo": {
+        "p_home": 0.2812
+      },
+      "home": "LAC",
+      "id": "5766d2e354a9bec31d848846edcf899e",
+      "line": {
+        "books": [
+          "BetOnline.ag",
+          "BetRivers",
+          "Bovada",
+          "DraftKings",
+          "FanDuel",
+          "LowVig.ag",
+          "MyBookie.ag"
+        ],
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.3683,
+        "lo": 0.3499,
+        "n": 7,
+        "p_home": 0.3589
+      },
+      "open": {
+        "at": "2026-12-02T10:21:01Z",
+        "p_home": 0.3589
       },
       "points_rest": null
     },
@@ -161,7 +354,7 @@
       "away": "PHI",
       "commence_time": "2026-12-05T00:10:00Z",
       "elo": {
-        "p_home": 0.6022
+        "p_home": 0.5841
       },
       "home": "ATL",
       "id": "9a5909940102f54ed4492ad19236373b",
@@ -171,7 +364,7 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
+        "captured_at": "2026-12-02T10:21:01Z",
         "hi": 0.4909,
         "lo": 0.4701,
         "n": 3,
@@ -197,7 +390,7 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
+        "captured_at": "2026-12-02T10:21:01Z",
         "hi": 0.2733,
         "lo": 0.2611,
         "n": 3,
@@ -223,8 +416,8 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
-        "hi": 0.4675,
+        "captured_at": "2026-12-02T10:21:01Z",
+        "hi": 0.4649,
         "lo": 0.4404,
         "n": 3,
         "p_home": 0.4536
@@ -239,7 +432,7 @@
       "away": "MEM",
       "commence_time": "2026-12-06T03:10:00Z",
       "elo": {
-        "p_home": 0.6973
+        "p_home": 0.69
       },
       "home": "POR",
       "id": "c831f17ecf92e2899770e70dd077daad",
@@ -249,7 +442,7 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-02T02:28:41Z",
+        "captured_at": "2026-12-02T10:21:01Z",
         "hi": 0.6674,
         "lo": 0.6557,
         "n": 3,
@@ -262,70 +455,14 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-12-02T02:28:41Z",
+  "generated_at": "2026-12-02T10:21:01Z",
   "models": {
-    "predictions_day": "2026-12-01",
-    "results_through": "2026-11-30",
+    "predictions_day": "2026-12-02",
+    "results_through": "2026-12-01",
     "status": "ok"
   },
-  "next_due": "2026-12-02T05:10-05:00",
+  "next_due": "2026-12-02T09:10-05:00",
   "recent_results": [
-    {
-      "away": "SAS",
-      "away_pts": 123,
-      "commence_time": "2026-11-24T03:11:00Z",
-      "elo": {
-        "p_home": 0.1107,
-        "published_at": "2026-11-23T10:16:09Z"
-      },
-      "elo_verdict": "favorite_won",
-      "home": "SAC",
-      "home_pts": 107,
-      "id": "17f31499f145cd9d3232819395d29448",
-      "market": {
-        "at": "2026-11-24T02:20:39Z",
-        "hi": 0.2827,
-        "lo": 0.2739,
-        "n": 9,
-        "p_home": 0.2782
-      },
-      "market_verdict": "favorite_won",
-      "points_rest": {
-        "margin": -15.22,
-        "p_home": 0.0939,
-        "published_at": "2026-11-23T10:16:09Z"
-      },
-      "points_rest_verdict": "favorite_won",
-      "recorded_at": "2026-11-24T10:14:46Z"
-    },
-    {
-      "away": "UTA",
-      "away_pts": 94,
-      "commence_time": "2026-11-24T03:11:00Z",
-      "elo": {
-        "p_home": 0.8475,
-        "published_at": "2026-11-23T10:16:09Z"
-      },
-      "elo_verdict": "favorite_won",
-      "home": "LAL",
-      "home_pts": 109,
-      "id": "3e9dc52cb055c0154839c4aec417955b",
-      "market": {
-        "at": "2026-11-24T02:20:39Z",
-        "hi": 0.853,
-        "lo": 0.8436,
-        "n": 9,
-        "p_home": 0.8469
-      },
-      "market_verdict": "favorite_won",
-      "points_rest": {
-        "margin": 12.27,
-        "p_home": 0.8564,
-        "published_at": "2026-11-23T10:16:09Z"
-      },
-      "points_rest_verdict": "favorite_won",
-      "recorded_at": "2026-11-24T10:14:46Z"
-    },
     {
       "away": "DET",
       "away_pts": 104,
@@ -1508,23 +1645,240 @@
       "points_rest": null,
       "points_rest_verdict": "not_graded",
       "recorded_at": "2026-12-01T10:21:10Z"
+    },
+    {
+      "away": "IND",
+      "away_pts": 124,
+      "commence_time": "2026-12-02T00:11:00Z",
+      "elo": {
+        "p_home": 0.7721,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "upset",
+      "home": "CLE",
+      "home_pts": 107,
+      "id": "968478b41b6e76e76d67c222a52b2506",
+      "market": {
+        "at": "2026-12-01T23:17:43Z",
+        "hi": 0.5335,
+        "lo": 0.5091,
+        "n": 9,
+        "p_home": 0.5247
+      },
+      "market_verdict": "upset",
+      "points_rest": {
+        "margin": 6.49,
+        "p_home": 0.7136,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "upset",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "MEM",
+      "away_pts": 97,
+      "commence_time": "2026-12-02T00:12:00Z",
+      "elo": {
+        "p_home": 0.6321,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "favorite_won",
+      "home": "PHI",
+      "home_pts": 103,
+      "id": "3247d10b995acdf0f33dcc9a9a41b199",
+      "market": {
+        "at": "2026-12-01T23:17:43Z",
+        "hi": 0.6188,
+        "lo": 0.6,
+        "n": 9,
+        "p_home": 0.611
+      },
+      "market_verdict": "favorite_won",
+      "points_rest": {
+        "margin": 0.8,
+        "p_home": 0.5276,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "favorite_won",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "ATL",
+      "away_pts": 100,
+      "commence_time": "2026-12-02T00:42:00Z",
+      "elo": {
+        "p_home": 0.5259,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "favorite_won",
+      "home": "MIA",
+      "home_pts": 105,
+      "id": "9624072633d6831ccec878409de3e7f8",
+      "market": {
+        "at": "2026-12-01T23:17:43Z",
+        "hi": 0.5888,
+        "lo": 0.5711,
+        "n": 9,
+        "p_home": 0.5714
+      },
+      "market_verdict": "favorite_won",
+      "points_rest": {
+        "margin": 0.04,
+        "p_home": 0.5012,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "toss_up",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "NYK",
+      "away_pts": 117,
+      "commence_time": "2026-12-02T01:13:00Z",
+      "elo": {
+        "p_home": 0.2434,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "upset",
+      "home": "CHI",
+      "home_pts": 123,
+      "id": "0afc051c7af2551d2155356da71536b6",
+      "market": {
+        "at": "2026-12-01T23:17:43Z",
+        "hi": 0.2668,
+        "lo": 0.259,
+        "n": 9,
+        "p_home": 0.2667
+      },
+      "market_verdict": "upset",
+      "points_rest": {
+        "margin": -6.73,
+        "p_home": 0.2796,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "upset",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "TOR",
+      "away_pts": 114,
+      "commence_time": "2026-12-02T01:42:00Z",
+      "elo": null,
+      "elo_verdict": "not_graded",
+      "home": "HOU",
+      "home_pts": 119,
+      "id": "53f52d3ce935c2d20ea97b9fa1ee197d",
+      "market": {
+        "at": "2026-12-01T23:17:43Z",
+        "hi": 0.6682,
+        "lo": 0.6542,
+        "n": 9,
+        "p_home": 0.6588
+      },
+      "market_verdict": "favorite_won",
+      "points_rest": null,
+      "points_rest_verdict": "not_graded",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "LAC",
+      "away_pts": 104,
+      "commence_time": "2026-12-02T02:11:00Z",
+      "elo": {
+        "p_home": 0.6863,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "upset",
+      "home": "PHX",
+      "home_pts": 94,
+      "id": "2dbdfa1ac3e7b7800f68b2f5467dfe76",
+      "market": {
+        "at": "2026-12-01T23:17:43Z",
+        "hi": 0.692,
+        "lo": 0.6817,
+        "n": 9,
+        "p_home": 0.6854
+      },
+      "market_verdict": "upset",
+      "points_rest": {
+        "margin": 4.62,
+        "p_home": 0.6559,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "upset",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "UTA",
+      "away_pts": 114,
+      "commence_time": "2026-12-02T03:11:00Z",
+      "elo": {
+        "p_home": 0.7188,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "upset",
+      "home": "GSW",
+      "home_pts": 110,
+      "id": "91ed2dba95756398ec7febd3bf857aab",
+      "market": {
+        "at": "2026-12-02T02:28:41Z",
+        "hi": 0.6361,
+        "lo": 0.609,
+        "n": 9,
+        "p_home": 0.6286
+      },
+      "market_verdict": "upset",
+      "points_rest": {
+        "margin": 5.15,
+        "p_home": 0.6727,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "upset",
+      "recorded_at": "2026-12-02T10:21:01Z"
+    },
+    {
+      "away": "MIN",
+      "away_pts": 113,
+      "commence_time": "2026-12-02T04:14:00Z",
+      "elo": {
+        "p_home": 0.5445,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "elo_verdict": "upset",
+      "home": "POR",
+      "home_pts": 104,
+      "id": "88fb69b40d4a7179985fb13ef4952d2e",
+      "market": {
+        "at": "2026-12-02T02:28:41Z",
+        "hi": 0.6078,
+        "lo": 0.5919,
+        "n": 9,
+        "p_home": 0.601
+      },
+      "market_verdict": "upset",
+      "points_rest": {
+        "margin": 0.24,
+        "p_home": 0.5083,
+        "published_at": "2026-12-01T10:21:10Z"
+      },
+      "points_rest_verdict": "toss_up",
+      "recorded_at": "2026-12-02T10:21:01Z"
     }
   ],
   "record": {
     "elo": {
-      "losses": 78,
-      "wins": 134
+      "losses": 83,
+      "wins": 136
     },
     "market": {
-      "losses": 88,
-      "wins": 198
+      "losses": 93,
+      "wins": 201
     },
     "points_rest": {
-      "losses": 75,
-      "wins": 137
+      "losses": 79,
+      "wins": 138
     }
   },
   "schema": 1,
-  "slot": "2026-12-01T21:10-05:00",
+  "slot": "2026-12-02T05:10-05:00",
   "sport": "basketball_nba"
 }
