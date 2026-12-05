@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
-        "hi": 0.3539,
+        "captured_at": "2026-12-05T20:14:26Z",
+        "hi": 0.3571,
         "lo": 0.3381,
         "n": 9,
-        "p_home": 0.3458
+        "p_home": 0.3491
       },
       "open": {
         "at": "2026-11-28T10:13:54Z",
@@ -58,7 +58,7 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
+        "captured_at": "2026-12-05T20:14:26Z",
         "hi": 0.637,
         "lo": 0.6222,
         "n": 9,
@@ -92,11 +92,11 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
-        "hi": 0.7672,
-        "lo": 0.759,
+        "captured_at": "2026-12-05T20:14:26Z",
+        "hi": 0.7913,
+        "lo": 0.7649,
         "n": 5,
-        "p_home": 0.7649
+        "p_home": 0.7729
       },
       "open": {
         "at": "2026-12-04T23:13:29Z",
@@ -120,11 +120,11 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
-        "hi": 0.5919,
+        "captured_at": "2026-12-05T20:14:26Z",
+        "hi": 0.5985,
         "lo": 0.5733,
         "n": 5,
-        "p_home": 0.5867
+        "p_home": 0.5919
       },
       "open": {
         "at": "2026-12-05T10:14:27Z",
@@ -148,8 +148,8 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
-        "hi": 0.8104,
+        "captured_at": "2026-12-05T20:14:26Z",
+        "hi": 0.8192,
         "lo": 0.7956,
         "n": 5,
         "p_home": 0.8078
@@ -176,11 +176,11 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
-        "hi": 0.5793,
+        "captured_at": "2026-12-05T20:14:26Z",
+        "hi": 0.5558,
         "lo": 0.5426,
         "n": 5,
-        "p_home": 0.557
+        "p_home": 0.549
       },
       "open": {
         "at": "2026-12-05T10:14:27Z",
@@ -204,9 +204,9 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
+        "captured_at": "2026-12-05T20:14:26Z",
         "hi": 0.729,
-        "lo": 0.705,
+        "lo": 0.7081,
         "n": 5,
         "p_home": 0.7122
       },
@@ -232,11 +232,11 @@
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
+        "captured_at": "2026-12-05T20:14:26Z",
         "hi": 0.4473,
         "lo": 0.4373,
         "n": 5,
-        "p_home": 0.441
+        "p_home": 0.4416
       },
       "open": {
         "at": "2026-12-05T02:19:50Z",
@@ -255,15 +255,16 @@
       "line": {
         "books": [
           "BetMGM",
+          "BetRivers",
           "Bovada",
           "DraftKings",
           "FanDuel"
         ],
-        "captured_at": "2026-12-05T17:12:34Z",
+        "captured_at": "2026-12-05T20:14:26Z",
         "hi": 0.8731,
-        "lo": 0.8499,
-        "n": 4,
-        "p_home": 0.8594
+        "lo": 0.848,
+        "n": 5,
+        "p_home": 0.8527
       },
       "open": {
         "at": "2026-12-05T10:14:27Z",
@@ -272,13 +273,13 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-12-05T17:12:34Z",
+  "generated_at": "2026-12-05T20:14:26Z",
   "models": {
     "predictions_day": "2026-12-05",
     "results_through": "2026-12-04",
     "status": "ok"
   },
-  "next_due": "2026-12-05T15:10-05:00",
+  "next_due": "2026-12-05T18:10-05:00",
   "recent_results": [
     {
       "away": "MIA",
@@ -1766,6 +1767,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-05T12:10-05:00",
+  "slot": "2026-12-05T15:10-05:00",
   "sport": "basketball_nba"
 }
