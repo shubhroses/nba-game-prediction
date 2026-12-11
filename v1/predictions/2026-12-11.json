@@ -1,0 +1,43 @@
+{
+  "code_commit": "8bb93f94ff80aed01f76833a5cd9feaed0ff2550",
+  "day": "2026-12-11",
+  "games": [
+    {
+      "away": "SAS",
+      "commence_time": "2026-12-12T01:10:00Z",
+      "elo": {
+        "away_rating": 1720,
+        "home_court": 40,
+        "home_rating": 1659,
+        "p_home": 0.4698
+      },
+      "home": "BOS",
+      "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+      "market": {
+        "at": "2026-12-11T02:25:14Z",
+        "hi": 0.4574,
+        "lo": 0.433,
+        "n": 8,
+        "p_home": 0.4473
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 0.99,
+        "margin": -1.45,
+        "p_home": 0.4497,
+        "rating_edge": -2.44,
+        "rest_edge": 0.0
+      }
+    }
+  ],
+  "parameters": {
+    "elo": "6b406fa7bf2c09456b3cdb348baa1370b1a6b094dc8c1e1a98471d4e36333b59",
+    "points_rest": "35aa82ba31018cb334985b17912f3bac189f153f501bf773e254a3164c84d146"
+  },
+  "published_at": "2026-12-11T10:18:27Z",
+  "reasons": [],
+  "results_through": "2026-12-10",
+  "schema": 1,
+  "sport": "basketball_nba",
+  "status": "ok"
+}

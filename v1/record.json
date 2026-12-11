@@ -1,7 +1,7 @@
 {
   "baseline_home": {
-    "games": 342,
-    "wins": 175
+    "games": 355,
+    "wins": 181
   },
   "by_day": [
     {
@@ -1059,37 +1059,59 @@
         "toss_ups": 0,
         "wins": 2
       }
+    },
+    {
+      "day": "2026-12-10",
+      "elo": {
+        "losses": 6,
+        "not_graded": 0,
+        "toss_ups": 1,
+        "wins": 6
+      },
+      "games": 13,
+      "market": {
+        "losses": 7,
+        "not_graded": 0,
+        "toss_ups": 0,
+        "wins": 6
+      },
+      "points_rest": {
+        "losses": 7,
+        "not_graded": 0,
+        "toss_ups": 0,
+        "wins": 6
+      }
     }
   ],
   "elo": {
-    "accuracy": 0.6192,
+    "accuracy": 0.6135,
     "accuracy_interval": [
-      0.5563,
-      0.6785
+      0.552,
+      0.6716
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 51,
-        "mean_p_favorite": 0.5584,
-        "wins": 25
+        "games": 55,
+        "mean_p_favorite": 0.558,
+        "wins": 27
       },
       {
         "band": "60-69",
-        "games": 70,
-        "mean_p_favorite": 0.6529,
-        "wins": 39
+        "games": 74,
+        "mean_p_favorite": 0.6521,
+        "wins": 42
       },
       {
         "band": "70-79",
-        "games": 74,
-        "mean_p_favorite": 0.747,
-        "wins": 45
+        "games": 76,
+        "mean_p_favorite": 0.7469,
+        "wins": 46
       },
       {
         "band": "80-89",
-        "games": 39,
-        "mean_p_favorite": 0.8486,
+        "games": 41,
+        "mean_p_favorite": 0.8484,
         "wins": 34
       },
       {
@@ -1121,33 +1143,55 @@
         "p_favorite": 0.8563
       },
       {
-        "away": "NYK",
-        "away_pts": 104,
-        "commence_time": "2026-11-14T00:13:00Z",
-        "favorite": "NYK",
-        "home": "IND",
-        "home_pts": 106,
-        "id": "6669b911691463c669a5c10574742e8e",
-        "p_favorite": 0.8337
+        "away": "MIN",
+        "away_pts": 106,
+        "commence_time": "2026-12-11T03:11:00Z",
+        "favorite": "MIN",
+        "home": "SAC",
+        "home_pts": 109,
+        "id": "ab300cf206757206cdec046fb0c4c002",
+        "p_favorite": 0.8555
       }
     ],
-    "brier": 0.2278,
+    "brier": 0.232,
     "brier_against_market": {
-      "difference": 0.0198,
-      "games": 249,
+      "difference": 0.0195,
+      "games": 262,
       "interval": [
-        0.0089,
-        0.0312
+        0.0087,
+        0.0306
       ]
     },
-    "games": 239,
+    "games": 251,
     "late": 0,
-    "log_loss": 0.6433,
-    "losses": 91,
+    "log_loss": 0.6539,
+    "losses": 97,
     "not_graded": 93,
     "picks_against_market": {
-      "differ": 18,
+      "differ": 20,
       "latest": [
+        {
+          "away": "POR",
+          "away_pts": 95,
+          "commence_time": "2026-12-11T01:10:00Z",
+          "home": "DAL",
+          "home_pts": 129,
+          "id": "947a00c94af0d88d060932f54c5feddc",
+          "market_pick": "DAL",
+          "pick": "POR",
+          "right": "market"
+        },
+        {
+          "away": "NOP",
+          "away_pts": 116,
+          "commence_time": "2026-12-11T00:41:00Z",
+          "home": "BKN",
+          "home_pts": 121,
+          "id": "b7805ab7469f9b223ebcc6617187b894",
+          "market_pick": "NOP",
+          "pick": "BKN",
+          "right": "model"
+        },
         {
           "away": "MIA",
           "away_pts": 110,
@@ -1235,62 +1279,40 @@
           "market_pick": "POR",
           "pick": "OKC",
           "right": "market"
-        },
-        {
-          "away": "NOP",
-          "away_pts": 123,
-          "commence_time": "2026-11-09T02:12:00Z",
-          "home": "LAC",
-          "home_pts": 139,
-          "id": "c205d8d8102fbb0e72929fff3c1fd089",
-          "market_pick": "NOP",
-          "pick": "LAC",
-          "right": "model"
-        },
-        {
-          "away": "PHI",
-          "away_pts": 95,
-          "commence_time": "2026-11-07T00:43:00Z",
-          "home": "CLE",
-          "home_pts": 119,
-          "id": "85869b2fdc16ef10d3e2582bf05ead95",
-          "market_pick": "PHI",
-          "pick": "CLE",
-          "right": "model"
         }
       ],
-      "market_right": 13,
-      "model_right": 5
+      "market_right": 14,
+      "model_right": 6
     },
-    "toss_ups": 10,
-    "wins": 148,
-    "with_line": 249
+    "toss_ups": 11,
+    "wins": 154,
+    "with_line": 262
   },
-  "games": 342,
+  "games": 355,
   "market": {
-    "accuracy": 0.6863,
+    "accuracy": 0.6776,
     "accuracy_interval": [
-      0.6337,
-      0.7346
+      0.6258,
+      0.7254
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 82,
-        "mean_p_favorite": 0.5591,
-        "wins": 48
+        "games": 87,
+        "mean_p_favorite": 0.5581,
+        "wins": 51
       },
       {
         "band": "60-69",
-        "games": 101,
+        "games": 105,
         "mean_p_favorite": 0.64,
-        "wins": 63
+        "wins": 64
       },
       {
         "band": "70-79",
-        "games": 90,
-        "mean_p_favorite": 0.7463,
-        "wins": 66
+        "games": 94,
+        "mean_p_favorite": 0.7466,
+        "wins": 68
       },
       {
         "band": "80-89",
@@ -1337,44 +1359,44 @@
         "p_favorite": 0.8262
       }
     ],
-    "brier": 0.2052,
-    "games": 322,
-    "log_loss": 0.5953,
-    "losses": 101,
+    "brier": 0.2086,
+    "games": 335,
+    "log_loss": 0.6029,
+    "losses": 108,
     "not_graded": 0,
     "toss_ups": 20,
-    "wins": 221,
-    "with_line": 342
+    "wins": 227,
+    "with_line": 355
   },
   "points_rest": {
-    "accuracy": 0.6329,
+    "accuracy": 0.624,
     "accuracy_interval": [
-      0.5699,
-      0.6917
+      0.5625,
+      0.6817
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 56,
-        "mean_p_favorite": 0.558,
-        "wins": 32
+        "games": 62,
+        "mean_p_favorite": 0.5583,
+        "wins": 35
       },
       {
         "band": "60-69",
-        "games": 79,
-        "mean_p_favorite": 0.6521,
-        "wins": 41
+        "games": 83,
+        "mean_p_favorite": 0.6524,
+        "wins": 43
       },
       {
         "band": "70-79",
-        "games": 60,
-        "mean_p_favorite": 0.7493,
-        "wins": 40
+        "games": 61,
+        "mean_p_favorite": 0.749,
+        "wins": 41
       },
       {
         "band": "80-89",
-        "games": 34,
-        "mean_p_favorite": 0.8431,
+        "games": 36,
+        "mean_p_favorite": 0.8432,
         "wins": 29
       },
       {
@@ -1385,6 +1407,16 @@
       }
     ],
     "biggest_upsets": [
+      {
+        "away": "MIN",
+        "away_pts": 106,
+        "commence_time": "2026-12-11T03:11:00Z",
+        "favorite": "MIN",
+        "home": "SAC",
+        "home_pts": 109,
+        "id": "ab300cf206757206cdec046fb0c4c002",
+        "p_favorite": 0.88
+      },
       {
         "away": "BKN",
         "away_pts": 119,
@@ -1404,35 +1436,47 @@
         "home_pts": 119,
         "id": "638cefeed67cdd691e1686e024981563",
         "p_favorite": 0.8491
-      },
-      {
-        "away": "OKC",
-        "away_pts": 96,
-        "commence_time": "2026-10-29T01:48:00Z",
-        "favorite": "OKC",
-        "home": "DAL",
-        "home_pts": 120,
-        "id": "1e3ca91e27ded6e4b4bb35aabb67b505",
-        "p_favorite": 0.8417
       }
     ],
-    "brier": 0.2233,
+    "brier": 0.2278,
     "brier_against_market": {
       "difference": 0.0152,
-      "games": 249,
+      "games": 262,
       "interval": [
-        0.0051,
-        0.0258
+        0.005,
+        0.0254
       ]
     },
-    "games": 237,
+    "games": 250,
     "late": 0,
-    "log_loss": 0.6328,
-    "losses": 87,
+    "log_loss": 0.6441,
+    "losses": 94,
     "not_graded": 93,
     "picks_against_market": {
-      "differ": 16,
+      "differ": 18,
       "latest": [
+        {
+          "away": "POR",
+          "away_pts": 95,
+          "commence_time": "2026-12-11T01:10:00Z",
+          "home": "DAL",
+          "home_pts": 129,
+          "id": "947a00c94af0d88d060932f54c5feddc",
+          "market_pick": "DAL",
+          "pick": "POR",
+          "right": "market"
+        },
+        {
+          "away": "DET",
+          "away_pts": 110,
+          "commence_time": "2026-12-11T00:11:00Z",
+          "home": "PHI",
+          "home_pts": 93,
+          "id": "0127f11f2b5ec6f56a381eb4782930f2",
+          "market_pick": "PHI",
+          "pick": "DET",
+          "right": "model"
+        },
         {
           "away": "MIA",
           "away_pts": 110,
@@ -1520,36 +1564,14 @@
           "market_pick": "POR",
           "pick": "OKC",
           "right": "market"
-        },
-        {
-          "away": "NOP",
-          "away_pts": 123,
-          "commence_time": "2026-11-09T02:12:00Z",
-          "home": "LAC",
-          "home_pts": 139,
-          "id": "c205d8d8102fbb0e72929fff3c1fd089",
-          "market_pick": "NOP",
-          "pick": "LAC",
-          "right": "model"
-        },
-        {
-          "away": "MIA",
-          "away_pts": 117,
-          "commence_time": "2026-11-05T03:41:00Z",
-          "home": "LAC",
-          "home_pts": 116,
-          "id": "72c786e70ad9360fdc41e4c2a50fa788",
-          "market_pick": "MIA",
-          "pick": "LAC",
-          "right": "market"
         }
       ],
-      "market_right": 11,
-      "model_right": 5
+      "market_right": 12,
+      "model_right": 6
     },
     "toss_ups": 12,
-    "wins": 150,
-    "with_line": 249
+    "wins": 156,
+    "with_line": 262
   },
   "schema": 1,
   "since": "2026-10-20",
