@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-15T14:19:13Z",
-        "hi": 0.3768,
+        "captured_at": "2026-12-15T17:16:01Z",
+        "hi": 0.3735,
         "lo": 0.3614,
         "n": 9,
-        "p_home": 0.366
+        "p_home": 0.3652
       },
       "open": {
         "at": "2026-12-15T02:24:46Z",
@@ -58,11 +58,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-15T14:19:13Z",
-        "hi": 0.4751,
-        "lo": 0.4609,
+        "captured_at": "2026-12-15T17:16:01Z",
+        "hi": 0.4715,
+        "lo": 0.4564,
         "n": 9,
-        "p_home": 0.4675
+        "p_home": 0.4574
       },
       "open": {
         "at": "2026-12-15T10:18:33Z",
@@ -71,13 +71,13 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-12-15T14:19:13Z",
+  "generated_at": "2026-12-15T17:16:01Z",
   "models": {
     "predictions_day": "2026-12-15",
     "results_through": "2026-12-14",
     "status": "ok"
   },
-  "next_due": "2026-12-15T12:10-05:00",
+  "next_due": "2026-12-15T15:10-05:00",
   "recent_results": [
     {
       "away": "MIA",
@@ -1292,6 +1292,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-15T09:10-05:00",
+  "slot": "2026-12-15T12:10-05:00",
   "sport": "basketball_nba"
 }
