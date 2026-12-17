@@ -1,0 +1,70 @@
+{
+  "code_commit": "8bb93f94ff80aed01f76833a5cd9feaed0ff2550",
+  "day": "2026-12-17",
+  "games": [
+    {
+      "away": "DAL",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "elo": {
+        "away_rating": 1514,
+        "home_court": 40,
+        "home_rating": 1517,
+        "p_home": 0.5616
+      },
+      "home": "PHI",
+      "id": "bbac99a30df5c40cf51a325fe9bc2847",
+      "market": {
+        "at": "2026-12-17T02:18:26Z",
+        "hi": 0.6674,
+        "lo": 0.6628,
+        "n": 2,
+        "p_home": 0.6651
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.0,
+        "margin": 2.3,
+        "p_home": 0.5788,
+        "rating_edge": -0.41,
+        "rest_edge": 1.71
+      }
+    },
+    {
+      "away": "ATL",
+      "commence_time": "2026-12-18T02:10:00Z",
+      "elo": {
+        "away_rating": 1557,
+        "home_court": 40,
+        "home_rating": 1538,
+        "p_home": 0.5302
+      },
+      "home": "DEN",
+      "id": "1dd29cca19d34e7c3ce46c2f17be593f",
+      "market": {
+        "at": "2026-12-17T02:18:26Z",
+        "hi": 0.6954,
+        "lo": 0.6728,
+        "n": 4,
+        "p_home": 0.6844
+      },
+      "neutral": false,
+      "points_rest": {
+        "home_court": 1.95,
+        "margin": 1.17,
+        "p_home": 0.5403,
+        "rating_edge": -0.46,
+        "rest_edge": -0.32
+      }
+    }
+  ],
+  "parameters": {
+    "elo": "6b406fa7bf2c09456b3cdb348baa1370b1a6b094dc8c1e1a98471d4e36333b59",
+    "points_rest": "35aa82ba31018cb334985b17912f3bac189f153f501bf773e254a3164c84d146"
+  },
+  "published_at": "2026-12-17T10:13:05Z",
+  "reasons": [],
+  "results_through": "2026-12-16",
+  "schema": 1,
+  "sport": "basketball_nba",
+  "status": "ok"
+}
