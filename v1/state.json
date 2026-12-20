@@ -1,8 +1,8 @@
 {
   "credits": {
     "last": 1,
-    "remaining": 348,
-    "used": 152
+    "remaining": 347,
+    "used": 153
   },
   "games": {
     "0127f11f2b5ec6f56a381eb4782930f2": {
@@ -453,6 +453,22 @@
         "p_home": 0.5627
       }
     },
+    "4d243c3c96b31d13fc381239e6cec042": {
+      "away": "SAC",
+      "commence_time": "2026-12-20T23:10:00Z",
+      "first": {
+        "at": "2026-12-20T02:17:26Z",
+        "p_home": 0.8351
+      },
+      "home": "MIA",
+      "latest": {
+        "at": "2026-12-20T02:17:26Z",
+        "hi": 0.8457,
+        "lo": 0.8296,
+        "n": 6,
+        "p_home": 0.8351
+      }
+    },
     "4e4abcf8e47129e452d8e536f709a7bb": {
       "away": "LAL",
       "commence_time": "2026-12-07T00:10:00Z",
@@ -533,20 +549,20 @@
         "p_home": 0.594
       }
     },
-    "660e53501179ad96e6e960f9b259529e": {
-      "away": "BOS",
-      "commence_time": "2026-12-06T00:40:00Z",
+    "63710a92da97008a76f8505525594146": {
+      "away": "UTA",
+      "commence_time": "2026-12-20T23:10:00Z",
       "first": {
-        "at": "2026-11-28T10:13:54Z",
-        "p_home": 0.3767
+        "at": "2026-12-20T02:17:26Z",
+        "p_home": 0.7298
       },
-      "home": "DET",
+      "home": "CLE",
       "latest": {
-        "at": "2026-12-05T23:12:54Z",
-        "hi": 0.3571,
-        "lo": 0.3396,
-        "n": 9,
-        "p_home": 0.3529
+        "at": "2026-12-20T02:17:26Z",
+        "hi": 0.7384,
+        "lo": 0.7242,
+        "n": 6,
+        "p_home": 0.7298
       }
     },
     "668bd6ef9185b18eeb7e2c05a9e32f55": {
@@ -595,6 +611,22 @@
         "lo": 0.3096,
         "n": 9,
         "p_home": 0.3111
+      }
+    },
+    "7368856be3f6d4491e4926d982f05ff8": {
+      "away": "SAS",
+      "commence_time": "2026-12-21T00:10:00Z",
+      "first": {
+        "at": "2026-12-20T02:17:26Z",
+        "p_home": 0.2174
+      },
+      "home": "NOP",
+      "latest": {
+        "at": "2026-12-20T02:17:26Z",
+        "hi": 0.2238,
+        "lo": 0.2047,
+        "n": 6,
+        "p_home": 0.2174
       }
     },
     "7cf4e4adc40a4d2ac7eeaae1ef52e091": {
@@ -1011,6 +1043,22 @@
         "lo": 0.6765,
         "n": 9,
         "p_home": 0.7455
+      }
+    },
+    "b6dbc24afd9de9febdc6ca54794f18b1": {
+      "away": "HOU",
+      "commence_time": "2026-12-20T20:40:00Z",
+      "first": {
+        "at": "2026-12-20T02:17:26Z",
+        "p_home": 0.2918
+      },
+      "home": "TOR",
+      "latest": {
+        "at": "2026-12-20T02:17:26Z",
+        "hi": 0.2998,
+        "lo": 0.2739,
+        "n": 6,
+        "p_home": 0.2918
       }
     },
     "b7805ab7469f9b223ebcc6617187b894": {
@@ -1477,6 +1525,22 @@
         "p_home": 0.7466
       }
     },
+    "f8ac339a665eda5683d45e0493363148": {
+      "away": "PHX",
+      "commence_time": "2026-12-20T21:10:00Z",
+      "first": {
+        "at": "2026-12-20T02:17:26Z",
+        "p_home": 0.6055
+      },
+      "home": "MEM",
+      "latest": {
+        "at": "2026-12-20T02:17:26Z",
+        "hi": 0.6139,
+        "lo": 0.5859,
+        "n": 6,
+        "p_home": 0.6055
+      }
+    },
     "f8d1f260b9ff6b176b16106428da0105": {
       "away": "UTA",
       "commence_time": "2026-12-19T00:40:00Z",
@@ -1492,10 +1556,26 @@
         "n": 9,
         "p_home": 0.8187
       }
+    },
+    "fc1961ecd80ca6764043b43bd20d2888": {
+      "away": "WAS",
+      "commence_time": "2026-12-20T20:10:00Z",
+      "first": {
+        "at": "2026-12-20T02:17:26Z",
+        "p_home": 0.5899
+      },
+      "home": "BKN",
+      "latest": {
+        "at": "2026-12-20T02:17:26Z",
+        "hi": 0.5924,
+        "lo": 0.5823,
+        "n": 4,
+        "p_home": 0.5899
+      }
     }
   },
-  "last_run_at": "2026-12-19T23:11:32Z",
-  "last_slot": "2026-12-19T18:10-05:00",
+  "last_run_at": "2026-12-20T02:17:26Z",
+  "last_slot": "2026-12-19T21:10-05:00",
   "models": {
     "built_at": "2026-12-19T10:11:57Z",
     "elo": {
@@ -1607,34 +1687,6 @@
     "last_run_at": "2026-12-19T10:11:57Z",
     "last_slot": "2026-12-19T05:10-05:00",
     "recent": [
-      {
-        "away": "SAS",
-        "away_pts": 84,
-        "commence_time": "2026-12-12T01:15:00Z",
-        "elo": {
-          "p_home": 0.4698,
-          "published_at": "2026-12-11T10:18:27Z"
-        },
-        "elo_verdict": "upset",
-        "home": "BOS",
-        "home_pts": 94,
-        "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
-        "market": {
-          "at": "2026-12-11T23:16:50Z",
-          "hi": 0.4649,
-          "lo": 0.447,
-          "n": 8,
-          "p_home": 0.4555
-        },
-        "market_verdict": "upset",
-        "points_rest": {
-          "margin": -1.45,
-          "p_home": 0.4497,
-          "published_at": "2026-12-11T10:18:27Z"
-        },
-        "points_rest_verdict": "upset",
-        "recorded_at": "2026-12-12T10:16:09Z"
-      },
       {
         "away": "MIL",
         "away_pts": 103,
