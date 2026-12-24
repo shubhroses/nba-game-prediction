@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-24T20:14:23Z",
-        "hi": 0.3674,
-        "lo": 0.3565,
+        "captured_at": "2026-12-24T23:13:31Z",
+        "hi": 0.3589,
+        "lo": 0.3396,
         "n": 9,
-        "p_home": 0.3614
+        "p_home": 0.3427
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -52,7 +52,7 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-24T20:14:23Z",
+        "captured_at": "2026-12-24T23:13:31Z",
         "hi": 0.6818,
         "lo": 0.6636,
         "n": 9,
@@ -77,17 +77,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-24T20:14:23Z",
+        "captured_at": "2026-12-24T23:13:31Z",
         "hi": 0.6075,
         "lo": 0.5751,
-        "n": 8,
-        "p_home": 0.5893
+        "n": 9,
+        "p_home": 0.5865
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -114,11 +115,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-24T20:14:23Z",
-        "hi": 0.6643,
-        "lo": 0.6386,
+        "captured_at": "2026-12-24T23:13:31Z",
+        "hi": 0.6597,
+        "lo": 0.6429,
         "n": 8,
-        "p_home": 0.66
+        "p_home": 0.6545
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -145,7 +146,7 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-24T20:14:23Z",
+        "captured_at": "2026-12-24T23:13:31Z",
         "hi": 0.4297,
         "lo": 0.4066,
         "n": 8,
@@ -158,13 +159,13 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-12-24T20:14:23Z",
+  "generated_at": "2026-12-24T23:13:31Z",
   "models": {
     "predictions_day": null,
     "results_through": "2026-12-23",
     "status": "ok"
   },
-  "next_due": "2026-12-24T18:10-05:00",
+  "next_due": "2026-12-24T21:10-05:00",
   "recent_results": [
     {
       "away": "GSW",
@@ -1960,6 +1961,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-24T15:10-05:00",
+  "slot": "2026-12-24T18:10-05:00",
   "sport": "basketball_nba"
 }
