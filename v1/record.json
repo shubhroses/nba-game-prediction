@@ -1,7 +1,7 @@
 {
   "baseline_home": {
-    "games": 438,
-    "wins": 224
+    "games": 453,
+    "wins": 228
   },
   "by_day": [
     {
@@ -1345,13 +1345,35 @@
         "toss_ups": 0,
         "wins": 0
       }
+    },
+    {
+      "day": "2026-12-23",
+      "elo": {
+        "losses": 5,
+        "not_graded": 6,
+        "toss_ups": 0,
+        "wins": 4
+      },
+      "games": 15,
+      "market": {
+        "losses": 6,
+        "not_graded": 0,
+        "toss_ups": 0,
+        "wins": 9
+      },
+      "points_rest": {
+        "losses": 5,
+        "not_graded": 6,
+        "toss_ups": 0,
+        "wins": 4
+      }
     }
   ],
   "elo": {
-    "accuracy": 0.6159,
+    "accuracy": 0.6109,
     "accuracy_interval": [
-      0.5599,
-      0.669
+      0.5557,
+      0.6634
     ],
     "bands": [
       {
@@ -1362,21 +1384,21 @@
       },
       {
         "band": "60-69",
-        "games": 88,
-        "mean_p_favorite": 0.6506,
-        "wins": 51
+        "games": 92,
+        "mean_p_favorite": 0.6507,
+        "wins": 52
       },
       {
         "band": "70-79",
-        "games": 84,
-        "mean_p_favorite": 0.7469,
-        "wins": 51
+        "games": 86,
+        "mean_p_favorite": 0.747,
+        "wins": 52
       },
       {
         "band": "80-89",
-        "games": 51,
-        "mean_p_favorite": 0.8507,
-        "wins": 42
+        "games": 54,
+        "mean_p_favorite": 0.8491,
+        "wins": 44
       },
       {
         "band": "90+",
@@ -1417,20 +1439,20 @@
         "p_favorite": 0.8563
       }
     ],
-    "brier": 0.2297,
+    "brier": 0.2321,
     "brier_against_market": {
-      "difference": 0.016,
-      "games": 315,
+      "difference": 0.0172,
+      "games": 324,
       "interval": [
-        0.0062,
-        0.0258
+        0.0077,
+        0.027
       ]
     },
-    "games": 302,
+    "games": 311,
     "late": 0,
-    "log_loss": 0.6489,
-    "losses": 116,
-    "not_graded": 123,
+    "log_loss": 0.6544,
+    "losses": 121,
+    "not_graded": 129,
     "picks_against_market": {
       "differ": 25,
       "latest": [
@@ -1549,40 +1571,40 @@
       "model_right": 8
     },
     "toss_ups": 13,
-    "wins": 186,
-    "with_line": 315
+    "wins": 190,
+    "with_line": 324
   },
-  "games": 438,
+  "games": 453,
   "market": {
-    "accuracy": 0.678,
+    "accuracy": 0.6753,
     "accuracy_interval": [
-      0.6314,
-      0.7214
+      0.6294,
+      0.7181
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 114,
+        "games": 118,
         "mean_p_favorite": 0.5573,
-        "wins": 67
+        "wins": 69
       },
       {
         "band": "60-69",
-        "games": 123,
-        "mean_p_favorite": 0.6409,
-        "wins": 77
+        "games": 127,
+        "mean_p_favorite": 0.6407,
+        "wins": 79
       },
       {
         "band": "70-79",
-        "games": 116,
-        "mean_p_favorite": 0.7461,
-        "wins": 83
+        "games": 121,
+        "mean_p_favorite": 0.7462,
+        "wins": 86
       },
       {
         "band": "80-89",
-        "games": 55,
-        "mean_p_favorite": 0.8405,
-        "wins": 49
+        "games": 57,
+        "mean_p_favorite": 0.8392,
+        "wins": 51
       },
       {
         "band": "90+",
@@ -1623,45 +1645,45 @@
         "p_favorite": 0.8262
       }
     ],
-    "brier": 0.2099,
-    "games": 410,
-    "log_loss": 0.6063,
-    "losses": 132,
+    "brier": 0.2102,
+    "games": 425,
+    "log_loss": 0.607,
+    "losses": 138,
     "not_graded": 0,
     "toss_ups": 28,
-    "wins": 278,
-    "with_line": 438
+    "wins": 287,
+    "with_line": 453
   },
   "points_rest": {
-    "accuracy": 0.6279,
+    "accuracy": 0.6226,
     "accuracy_interval": [
-      0.572,
-      0.6806
+      0.5674,
+      0.6747
     ],
     "bands": [
       {
         "band": "52-59",
-        "games": 80,
-        "mean_p_favorite": 0.5587,
+        "games": 82,
+        "mean_p_favorite": 0.5595,
         "wins": 44
       },
       {
         "band": "60-69",
-        "games": 101,
-        "mean_p_favorite": 0.6527,
-        "wins": 56
+        "games": 105,
+        "mean_p_favorite": 0.6533,
+        "wins": 58
       },
       {
         "band": "70-79",
-        "games": 67,
-        "mean_p_favorite": 0.7493,
+        "games": 68,
+        "mean_p_favorite": 0.7497,
         "wins": 44
       },
       {
         "band": "80-89",
-        "games": 45,
-        "mean_p_favorite": 0.8441,
-        "wins": 37
+        "games": 47,
+        "mean_p_favorite": 0.8431,
+        "wins": 39
       },
       {
         "band": "90+",
@@ -1702,20 +1724,20 @@
         "p_favorite": 0.8491
       }
     ],
-    "brier": 0.2266,
+    "brier": 0.2278,
     "brier_against_market": {
       "difference": 0.0129,
-      "games": 315,
+      "games": 324,
       "interval": [
-        0.0036,
-        0.022
+        0.0042,
+        0.0219
       ]
     },
-    "games": 301,
+    "games": 310,
     "late": 0,
-    "log_loss": 0.6416,
-    "losses": 112,
-    "not_graded": 123,
+    "log_loss": 0.6443,
+    "losses": 117,
+    "not_graded": 129,
     "picks_against_market": {
       "differ": 25,
       "latest": [
@@ -1834,8 +1856,8 @@
       "model_right": 9
     },
     "toss_ups": 14,
-    "wins": 189,
-    "with_line": 315
+    "wins": 193,
+    "with_line": 324
   },
   "schema": 1,
   "since": "2026-10-20",
