@@ -1,13 +1,13 @@
 {
   "games": [
     {
-      "away": "MIA",
-      "commence_time": "2026-12-25T19:30:00Z",
+      "away": "PHI",
+      "commence_time": "2026-12-25T22:00:00Z",
       "elo": {
-        "p_home": 0.7414
+        "p_home": 0.7129
       },
-      "home": "BOS",
-      "id": "d60e7fc0690e4dff121a086395e24de4",
+      "home": "LAL",
+      "id": "dfd908bad3a3bfcae9e08bf128273b18",
       "line": {
         "books": [
           "BetMGM",
@@ -20,46 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-25T17:12:41Z",
-        "hi": 0.6735,
-        "lo": 0.6659,
+        "captured_at": "2026-12-25T20:13:36Z",
+        "hi": 0.5222,
+        "lo": 0.5105,
         "n": 9,
-        "p_home": 0.6674
-      },
-      "open": {
-        "at": "2026-10-10T19:18:44Z",
-        "p_home": 0.6184
-      },
-      "points_rest": {
-        "home_court": 0.94,
-        "margin": 6.59,
-        "p_home": 0.7163,
-        "rating_edge": 5.33,
-        "rest_edge": 0.32
-      }
-    },
-    {
-      "away": "PHI",
-      "commence_time": "2026-12-25T22:00:00Z",
-      "elo": {
-        "p_home": 0.7129
-      },
-      "home": "LAL",
-      "id": "dfd908bad3a3bfcae9e08bf128273b18",
-      "line": {
-        "books": [
-          "BetMGM",
-          "BetRivers",
-          "Bovada",
-          "DraftKings",
-          "FanDuel",
-          "MyBookie.ag"
-        ],
-        "captured_at": "2026-12-25T17:12:41Z",
-        "hi": 0.5184,
-        "lo": 0.4961,
-        "n": 6,
-        "p_home": 0.5045
+        "p_home": 0.5143
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -93,11 +58,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-25T17:12:41Z",
-        "hi": 0.6274,
-        "lo": 0.6188,
+        "captured_at": "2026-12-25T20:13:36Z",
+        "hi": 0.625,
+        "lo": 0.6173,
         "n": 9,
-        "p_home": 0.6235
+        "p_home": 0.6204
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -131,11 +96,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-25T17:12:41Z",
-        "hi": 0.3796,
-        "lo": 0.3541,
+        "captured_at": "2026-12-25T20:13:36Z",
+        "hi": 0.3857,
+        "lo": 0.3693,
         "n": 9,
-        "p_home": 0.3678
+        "p_home": 0.3765
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -150,13 +115,13 @@
       }
     }
   ],
-  "generated_at": "2026-12-25T17:12:41Z",
+  "generated_at": "2026-12-25T20:13:36Z",
   "models": {
     "predictions_day": "2026-12-25",
     "results_through": "2026-12-23",
     "status": "ok"
   },
-  "next_due": "2026-12-25T15:10-05:00",
+  "next_due": "2026-12-25T18:10-05:00",
   "recent_results": [
     {
       "away": "DAL",
@@ -1602,6 +1567,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-25T12:10-05:00",
+  "slot": "2026-12-25T15:10-05:00",
   "sport": "basketball_nba"
 }
