@@ -1,46 +1,8 @@
 {
   "games": [
     {
-      "away": "PHI",
-      "commence_time": "2026-12-25T22:00:00Z",
-      "elo": {
-        "p_home": 0.7129
-      },
-      "home": "LAL",
-      "id": "dfd908bad3a3bfcae9e08bf128273b18",
-      "line": {
-        "books": [
-          "BetMGM",
-          "BetOnline.ag",
-          "BetRivers",
-          "BetUS",
-          "Bovada",
-          "DraftKings",
-          "FanDuel",
-          "LowVig.ag",
-          "MyBookie.ag"
-        ],
-        "captured_at": "2026-12-25T20:13:36Z",
-        "hi": 0.5222,
-        "lo": 0.5105,
-        "n": 9,
-        "p_home": 0.5143
-      },
-      "open": {
-        "at": "2026-10-10T19:18:44Z",
-        "p_home": 0.5112
-      },
-      "points_rest": {
-        "home_court": 0.99,
-        "margin": 4.99,
-        "p_home": 0.6675,
-        "rating_edge": 4.64,
-        "rest_edge": -0.64
-      }
-    },
-    {
       "away": "OKC",
-      "commence_time": "2026-12-26T01:00:00Z",
+      "commence_time": "2026-12-26T01:10:00Z",
       "elo": {
         "p_home": 0.6049
       },
@@ -58,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-25T20:13:36Z",
-        "hi": 0.625,
-        "lo": 0.6173,
+        "captured_at": "2026-12-25T23:12:55Z",
+        "hi": 0.6235,
+        "lo": 0.6064,
         "n": 9,
-        "p_home": 0.6204
+        "p_home": 0.6188
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -78,7 +40,7 @@
     },
     {
       "away": "DEN",
-      "commence_time": "2026-12-26T03:30:00Z",
+      "commence_time": "2026-12-26T03:40:00Z",
       "elo": {
         "p_home": 0.4048
       },
@@ -96,11 +58,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-25T20:13:36Z",
+        "captured_at": "2026-12-25T23:12:55Z",
         "hi": 0.3857,
         "lo": 0.3693,
         "n": 9,
-        "p_home": 0.3765
+        "p_home": 0.375
       },
       "open": {
         "at": "2026-10-10T19:18:44Z",
@@ -115,13 +77,13 @@
       }
     }
   ],
-  "generated_at": "2026-12-25T20:13:36Z",
+  "generated_at": "2026-12-25T23:12:55Z",
   "models": {
     "predictions_day": "2026-12-25",
     "results_through": "2026-12-23",
     "status": "ok"
   },
-  "next_due": "2026-12-25T18:10-05:00",
+  "next_due": "2026-12-25T21:10-05:00",
   "recent_results": [
     {
       "away": "DAL",
@@ -1567,6 +1529,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-25T15:10-05:00",
+  "slot": "2026-12-25T18:10-05:00",
   "sport": "basketball_nba"
 }
