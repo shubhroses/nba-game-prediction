@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-28T17:13:32Z",
-        "hi": 0.6112,
-        "lo": 0.598,
+        "captured_at": "2026-12-28T20:13:43Z",
+        "hi": 0.625,
+        "lo": 0.603,
         "n": 9,
-        "p_home": 0.603
+        "p_home": 0.607
       },
       "open": {
         "at": "2026-12-28T02:20:11Z",
@@ -58,9 +58,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-28T17:13:32Z",
-        "hi": 0.7917,
-        "lo": 0.7678,
+        "captured_at": "2026-12-28T20:13:43Z",
+        "hi": 0.7829,
+        "lo": 0.7534,
         "n": 9,
         "p_home": 0.7706
       },
@@ -90,9 +90,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-28T17:13:32Z",
-        "hi": 0.7649,
-        "lo": 0.752,
+        "captured_at": "2026-12-28T20:13:43Z",
+        "hi": 0.759,
+        "lo": 0.7456,
         "n": 9,
         "p_home": 0.7558
       },
@@ -122,11 +122,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-28T17:13:32Z",
+        "captured_at": "2026-12-28T20:13:43Z",
         "hi": 0.6713,
-        "lo": 0.6524,
+        "lo": 0.6636,
         "n": 9,
-        "p_home": 0.6588
+        "p_home": 0.6667
       },
       "open": {
         "at": "2026-12-28T10:14:41Z",
@@ -135,42 +135,14 @@
       "points_rest": null
     }
   ],
-  "generated_at": "2026-12-28T17:13:32Z",
+  "generated_at": "2026-12-28T20:13:43Z",
   "models": {
     "predictions_day": "2026-12-28",
     "results_through": "2026-12-27",
     "status": "ok"
   },
-  "next_due": "2026-12-28T15:10-05:00",
+  "next_due": "2026-12-28T18:10-05:00",
   "recent_results": [
-    {
-      "away": "WAS",
-      "away_pts": 102,
-      "commence_time": "2026-12-20T20:11:00Z",
-      "elo": {
-        "p_home": 0.5911,
-        "published_at": "2026-12-20T10:12:11Z"
-      },
-      "elo_verdict": "favorite_won",
-      "home": "BKN",
-      "home_pts": 105,
-      "id": "fc1961ecd80ca6764043b43bd20d2888",
-      "market": {
-        "at": "2026-12-20T17:17:27Z",
-        "hi": 0.5816,
-        "lo": 0.5711,
-        "n": 9,
-        "p_home": 0.5736
-      },
-      "market_verdict": "favorite_won",
-      "points_rest": {
-        "margin": 1.29,
-        "p_home": 0.5448,
-        "published_at": "2026-12-20T10:12:11Z"
-      },
-      "points_rest_verdict": "favorite_won",
-      "recorded_at": "2026-12-21T10:14:41Z"
-    },
     {
       "away": "HOU",
       "away_pts": 106,
@@ -1769,6 +1741,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-28T12:10-05:00",
+  "slot": "2026-12-28T15:10-05:00",
   "sport": "basketball_nba"
 }
