@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
-        "hi": 0.759,
-        "lo": 0.7254,
+        "captured_at": "2026-12-29T20:14:50Z",
+        "hi": 0.7711,
+        "lo": 0.7534,
         "n": 9,
-        "p_home": 0.7332
+        "p_home": 0.7627
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -58,9 +58,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
+        "captured_at": "2026-12-29T20:14:50Z",
         "hi": 0.6659,
-        "lo": 0.6509,
+        "lo": 0.6492,
         "n": 9,
         "p_home": 0.6581
       },
@@ -96,11 +96,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
+        "captured_at": "2026-12-29T20:14:50Z",
         "hi": 0.5222,
         "lo": 0.5039,
         "n": 9,
-        "p_home": 0.5182
+        "p_home": 0.5156
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -134,9 +134,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
+        "captured_at": "2026-12-29T20:14:50Z",
         "hi": 0.8392,
-        "lo": 0.8134,
+        "lo": 0.8178,
         "n": 9,
         "p_home": 0.8269
       },
@@ -172,11 +172,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
-        "hi": 0.4125,
-        "lo": 0.389,
+        "captured_at": "2026-12-29T20:14:50Z",
+        "hi": 0.397,
+        "lo": 0.3741,
         "n": 9,
-        "p_home": 0.4081
+        "p_home": 0.3926
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -210,9 +210,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
+        "captured_at": "2026-12-29T20:14:50Z",
         "hi": 0.4727,
-        "lo": 0.4625,
+        "lo": 0.4621,
         "n": 9,
         "p_home": 0.4637
       },
@@ -248,11 +248,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
-        "hi": 0.7505,
-        "lo": 0.7362,
+        "captured_at": "2026-12-29T20:14:50Z",
+        "hi": 0.7619,
+        "lo": 0.748,
         "n": 9,
-        "p_home": 0.739
+        "p_home": 0.7562
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -286,11 +286,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
-        "hi": 0.251,
-        "lo": 0.2289,
+        "captured_at": "2026-12-29T20:14:50Z",
+        "hi": 0.2534,
+        "lo": 0.2323,
         "n": 9,
-        "p_home": 0.2336
+        "p_home": 0.2395
       },
       "open": {
         "at": "2026-12-29T10:14:22Z",
@@ -311,18 +311,17 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
-          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T17:13:28Z",
-        "hi": 0.4359,
-        "lo": 0.4207,
-        "n": 9,
-        "p_home": 0.4289
+        "captured_at": "2026-12-29T20:14:50Z",
+        "hi": 0.4908,
+        "lo": 0.4753,
+        "n": 8,
+        "p_home": 0.4824
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -337,13 +336,13 @@
       }
     }
   ],
-  "generated_at": "2026-12-29T17:13:28Z",
+  "generated_at": "2026-12-29T20:14:50Z",
   "models": {
     "predictions_day": "2026-12-29",
     "results_through": "2026-12-28",
     "status": "ok"
   },
-  "next_due": "2026-12-29T15:10-05:00",
+  "next_due": "2026-12-29T18:10-05:00",
   "recent_results": [
     {
       "away": "SAC",
@@ -1810,6 +1809,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-29T12:10-05:00",
+  "slot": "2026-12-29T15:10-05:00",
   "sport": "basketball_nba"
 }
