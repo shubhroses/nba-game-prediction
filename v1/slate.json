@@ -20,11 +20,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.7711,
-        "lo": 0.7534,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.7605,
+        "lo": 0.748,
         "n": 9,
-        "p_home": 0.7627
+        "p_home": 0.7543
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -58,9 +58,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
+        "captured_at": "2026-12-29T23:13:42Z",
         "hi": 0.6659,
-        "lo": 0.6492,
+        "lo": 0.6557,
         "n": 9,
         "p_home": 0.6581
       },
@@ -96,11 +96,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.5222,
-        "lo": 0.5039,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.5236,
+        "lo": 0.5105,
         "n": 9,
-        "p_home": 0.5156
+        "p_home": 0.517
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -134,9 +134,9 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.8392,
-        "lo": 0.8178,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.8369,
+        "lo": 0.8204,
         "n": 9,
         "p_home": 0.8269
       },
@@ -172,11 +172,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.397,
-        "lo": 0.3741,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.407,
+        "lo": 0.3796,
         "n": 9,
-        "p_home": 0.3926
+        "p_home": 0.3905
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -210,11 +210,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.4727,
-        "lo": 0.4621,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.4661,
+        "lo": 0.4473,
         "n": 9,
-        "p_home": 0.4637
+        "p_home": 0.4564
       },
       "open": {
         "at": "2026-12-28T23:15:00Z",
@@ -248,11 +248,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.7619,
-        "lo": 0.748,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.7649,
+        "lo": 0.7466,
         "n": 9,
-        "p_home": 0.7562
+        "p_home": 0.7505
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -286,11 +286,11 @@
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.2534,
-        "lo": 0.2323,
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.2611,
+        "lo": 0.241,
         "n": 9,
-        "p_home": 0.2395
+        "p_home": 0.2495
       },
       "open": {
         "at": "2026-12-29T10:14:22Z",
@@ -311,17 +311,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2026-12-29T20:14:50Z",
-        "hi": 0.4908,
-        "lo": 0.4753,
-        "n": 8,
-        "p_home": 0.4824
+        "captured_at": "2026-12-29T23:13:42Z",
+        "hi": 0.4778,
+        "lo": 0.4531,
+        "n": 9,
+        "p_home": 0.4665
       },
       "open": {
         "at": "2026-12-29T02:29:58Z",
@@ -336,13 +337,13 @@
       }
     }
   ],
-  "generated_at": "2026-12-29T20:14:50Z",
+  "generated_at": "2026-12-29T23:13:42Z",
   "models": {
     "predictions_day": "2026-12-29",
     "results_through": "2026-12-28",
     "status": "ok"
   },
-  "next_due": "2026-12-29T18:10-05:00",
+  "next_due": "2026-12-29T21:10-05:00",
   "recent_results": [
     {
       "away": "SAC",
@@ -1809,6 +1810,6 @@
     }
   },
   "schema": 1,
-  "slot": "2026-12-29T15:10-05:00",
+  "slot": "2026-12-29T18:10-05:00",
   "sport": "basketball_nba"
 }
