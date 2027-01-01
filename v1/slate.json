@@ -13,17 +13,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2027-01-01T10:14:19Z",
-        "hi": 0.1553,
-        "lo": 0.1317,
-        "n": 8,
-        "p_home": 0.1528
+        "captured_at": "2027-01-01T14:14:42Z",
+        "hi": 0.1729,
+        "lo": 0.152,
+        "n": 9,
+        "p_home": 0.1564
       },
       "open": {
         "at": "2027-01-01T10:14:19Z",
@@ -44,17 +45,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2027-01-01T10:14:19Z",
-        "hi": 0.7466,
-        "lo": 0.729,
-        "n": 8,
-        "p_home": 0.7352
+        "captured_at": "2027-01-01T14:14:42Z",
+        "hi": 0.7544,
+        "lo": 0.7362,
+        "n": 9,
+        "p_home": 0.744
       },
       "open": {
         "at": "2027-01-01T10:14:19Z",
@@ -75,17 +77,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2027-01-01T10:14:19Z",
-        "hi": 0.6954,
-        "lo": 0.6735,
-        "n": 8,
-        "p_home": 0.6818
+        "captured_at": "2027-01-01T14:14:42Z",
+        "hi": 0.7143,
+        "lo": 0.6818,
+        "n": 9,
+        "p_home": 0.6974
       },
       "open": {
         "at": "2027-01-01T10:14:19Z",
@@ -106,17 +109,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2027-01-01T10:14:19Z",
-        "hi": 0.202,
-        "lo": 0.1704,
-        "n": 8,
-        "p_home": 0.1758
+        "captured_at": "2027-01-01T14:14:42Z",
+        "hi": 0.1866,
+        "lo": 0.1716,
+        "n": 9,
+        "p_home": 0.1754
       },
       "open": {
         "at": "2027-01-01T02:18:51Z",
@@ -143,17 +147,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2027-01-01T10:14:19Z",
-        "hi": 0.8791,
+        "captured_at": "2027-01-01T14:14:42Z",
+        "hi": 0.8731,
         "lo": 0.853,
-        "n": 8,
-        "p_home": 0.8618
+        "n": 9,
+        "p_home": 0.8626
       },
       "open": {
         "at": "2027-01-01T02:18:51Z",
@@ -180,17 +185,18 @@
           "BetMGM",
           "BetOnline.ag",
           "BetRivers",
+          "BetUS",
           "Bovada",
           "DraftKings",
           "FanDuel",
           "LowVig.ag",
           "MyBookie.ag"
         ],
-        "captured_at": "2027-01-01T10:14:19Z",
-        "hi": 0.2616,
-        "lo": 0.241,
-        "n": 8,
-        "p_home": 0.2565
+        "captured_at": "2027-01-01T14:14:42Z",
+        "hi": 0.257,
+        "lo": 0.2433,
+        "n": 9,
+        "p_home": 0.2534
       },
       "open": {
         "at": "2027-01-01T02:18:51Z",
@@ -205,13 +211,13 @@
       }
     }
   ],
-  "generated_at": "2027-01-01T10:14:19Z",
+  "generated_at": "2027-01-01T14:14:42Z",
   "models": {
     "predictions_day": "2027-01-01",
     "results_through": "2026-12-31",
     "status": "ok"
   },
-  "next_due": "2027-01-01T09:10-05:00",
+  "next_due": "2027-01-01T12:10-05:00",
   "recent_results": [
     {
       "away": "SAS",
@@ -1650,6 +1656,6 @@
     }
   },
   "schema": 1,
-  "slot": "2027-01-01T05:10-05:00",
+  "slot": "2027-01-01T09:10-05:00",
   "sport": "basketball_nba"
 }
