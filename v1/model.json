@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-31T10:14:25Z",
+  "built_at": "2027-01-01T10:14:17Z",
   "code_commit": "8bb93f94ff80aed01f76833a5cd9feaed0ff2550",
   "elo": {
     "constants": {
@@ -10,11 +10,11 @@
     },
     "ratings": {
       "ATL": {
-        "rating": 1562,
+        "rating": 1566,
         "week_ago": 1581
       },
       "BKN": {
-        "rating": 1388,
+        "rating": 1402,
         "week_ago": 1395
       },
       "BOS": {
@@ -22,7 +22,7 @@
         "week_ago": 1686
       },
       "CHA": {
-        "rating": 1533,
+        "rating": 1524,
         "week_ago": 1498
       },
       "CHI": {
@@ -30,7 +30,7 @@
         "week_ago": 1476
       },
       "CLE": {
-        "rating": 1508,
+        "rating": 1513,
         "week_ago": 1506
       },
       "DAL": {
@@ -38,7 +38,7 @@
         "week_ago": 1534
       },
       "DEN": {
-        "rating": 1573,
+        "rating": 1585,
         "week_ago": 1567
       },
       "DET": {
@@ -54,15 +54,15 @@
         "week_ago": 1659
       },
       "IND": {
-        "rating": 1496,
+        "rating": 1476,
         "week_ago": 1501
       },
       "LAC": {
-        "rating": 1366,
+        "rating": 1361,
         "week_ago": 1383
       },
       "LAL": {
-        "rating": 1609,
+        "rating": 1611,
         "week_ago": 1614
       },
       "MEM": {
@@ -70,31 +70,31 @@
         "week_ago": 1535
       },
       "MIA": {
-        "rating": 1509,
+        "rating": 1505,
         "week_ago": 1543
       },
       "MIL": {
-        "rating": 1306,
+        "rating": 1303,
         "week_ago": 1314
       },
       "MIN": {
-        "rating": 1600,
+        "rating": 1587,
         "week_ago": 1603
       },
       "NOP": {
-        "rating": 1326,
+        "rating": 1323,
         "week_ago": 1339
       },
       "NYK": {
-        "rating": 1573,
+        "rating": 1556,
         "week_ago": 1569
       },
       "OKC": {
-        "rating": 1604,
+        "rating": 1608,
         "week_ago": 1569
       },
       "ORL": {
-        "rating": 1516,
+        "rating": 1537,
         "week_ago": 1520
       },
       "PHI": {
@@ -102,7 +102,7 @@
         "week_ago": 1496
       },
       "PHX": {
-        "rating": 1511,
+        "rating": 1528,
         "week_ago": 1507
       },
       "POR": {
@@ -110,11 +110,11 @@
         "week_ago": 1526
       },
       "SAC": {
-        "rating": 1274,
+        "rating": 1260,
         "week_ago": 1292
       },
       "SAS": {
-        "rating": 1733,
+        "rating": 1742,
         "week_ago": 1710
       },
       "TOR": {
@@ -131,36 +131,36 @@
       }
     }
   },
-  "games": 497,
+  "games": 506,
   "parameters": {
     "elo": "6b406fa7bf2c09456b3cdb348baa1370b1a6b094dc8c1e1a98471d4e36333b59",
     "points_rest": "35aa82ba31018cb334985b17912f3bac189f153f501bf773e254a3164c84d146"
   },
   "points_rest": {
-    "home_court": 1.59,
+    "home_court": 1.57,
     "ratings": {
       "ATL": {
-        "rating": 1.2,
-        "uncertainty": 2.24
+        "rating": 1.43,
+        "uncertainty": 2.22
       },
       "BKN": {
-        "rating": -4.24,
-        "uncertainty": 2.19
+        "rating": -3.63,
+        "uncertainty": 2.18
       },
       "BOS": {
         "rating": 7.11,
         "uncertainty": 2.2
       },
       "CHA": {
-        "rating": 1.02,
-        "uncertainty": 2.22
+        "rating": 0.48,
+        "uncertainty": 2.21
       },
       "CHI": {
         "rating": -2.12,
         "uncertainty": 2.2
       },
       "CLE": {
-        "rating": 0.02,
+        "rating": 0.22,
         "uncertainty": 2.21
       },
       "DAL": {
@@ -168,7 +168,7 @@
         "uncertainty": 2.26
       },
       "DEN": {
-        "rating": 2.3,
+        "rating": 2.7,
         "uncertainty": 2.22
       },
       "DET": {
@@ -184,75 +184,75 @@
         "uncertainty": 2.23
       },
       "IND": {
-        "rating": -0.69,
-        "uncertainty": 2.21
+        "rating": -1.43,
+        "uncertainty": 2.2
       },
       "LAC": {
-        "rating": -4.27,
-        "uncertainty": 2.21
+        "rating": -4.46,
+        "uncertainty": 2.2
       },
       "LAL": {
-        "rating": 3.45,
-        "uncertainty": 2.22
+        "rating": 3.38,
+        "uncertainty": 2.21
       },
       "MEM": {
         "rating": 1.67,
         "uncertainty": 2.17
       },
       "MIA": {
-        "rating": -0.35,
-        "uncertainty": 2.2
+        "rating": -0.33,
+        "uncertainty": 2.19
       },
       "MIL": {
-        "rating": -7.48,
-        "uncertainty": 2.2
+        "rating": -7.69,
+        "uncertainty": 2.19
       },
       "MIN": {
-        "rating": 3.75,
+        "rating": 3.36,
         "uncertainty": 2.19
       },
       "NOP": {
-        "rating": -5.22,
-        "uncertainty": 2.18
+        "rating": -5.15,
+        "uncertainty": 2.16
       },
       "NYK": {
-        "rating": 1.97,
-        "uncertainty": 2.23
+        "rating": 1.34,
+        "uncertainty": 2.2
       },
       "OKC": {
-        "rating": 3.67,
-        "uncertainty": 2.21
+        "rating": 3.65,
+        "uncertainty": 2.2
       },
       "ORL": {
-        "rating": -0.07,
-        "uncertainty": 2.21
+        "rating": 0.68,
+        "uncertainty": 2.2
       },
       "PHI": {
-        "rating": 0.07,
+        "rating": 0.08,
         "uncertainty": 2.21
       },
       "PHX": {
-        "rating": 0.05,
-        "uncertainty": 2.2
+        "rating": 0.67,
+        "uncertainty": 2.18
       },
       "POR": {
         "rating": 1.48,
         "uncertainty": 2.2
       },
       "SAC": {
-        "rating": -9.05,
-        "uncertainty": 2.26
+        "rating": -9.68,
+        "uncertainty": 2.24
       },
       "SAS": {
-        "rating": 8.1,
-        "uncertainty": 2.15
+        "rating": 8.61,
+        "uncertainty": 2.14
       },
       "TOR": {
         "rating": -0.69,
         "uncertainty": 2.21
       },
       "UTA": {
-        "rating": -4.42,
+        "rating": -4.41,
         "uncertainty": 2.21
       },
       "WAS": {
@@ -262,7 +262,7 @@
     }
   },
   "reasons": [],
-  "results_through": "2026-12-30",
+  "results_through": "2026-12-31",
   "schema": 1,
   "season": "2026-27",
   "sport": "basketball_nba",
@@ -270,18 +270,18 @@
   "teams": {
     "ATL": {
       "losses": 13,
-      "wins": 19
+      "wins": 20
     },
     "BKN": {
       "losses": 21,
-      "wins": 12
+      "wins": 13
     },
     "BOS": {
       "losses": 8,
       "wins": 26
     },
     "CHA": {
-      "losses": 18,
+      "losses": 19,
       "wins": 14
     },
     "CHI": {
@@ -290,7 +290,7 @@
     },
     "CLE": {
       "losses": 18,
-      "wins": 15
+      "wins": 16
     },
     "DAL": {
       "losses": 11,
@@ -298,7 +298,7 @@
     },
     "DEN": {
       "losses": 13,
-      "wins": 18
+      "wins": 19
     },
     "DET": {
       "losses": 13,
@@ -313,48 +313,48 @@
       "wins": 22
     },
     "IND": {
-      "losses": 18,
+      "losses": 19,
       "wins": 15
     },
     "LAC": {
-      "losses": 26,
+      "losses": 27,
       "wins": 6
     },
     "LAL": {
       "losses": 8,
-      "wins": 25
+      "wins": 26
     },
     "MEM": {
       "losses": 13,
       "wins": 22
     },
     "MIA": {
-      "losses": 13,
+      "losses": 14,
       "wins": 20
     },
     "MIL": {
-      "losses": 29,
+      "losses": 30,
       "wins": 5
     },
     "MIN": {
-      "losses": 12,
+      "losses": 13,
       "wins": 22
     },
     "NOP": {
-      "losses": 27,
+      "losses": 28,
       "wins": 8
     },
     "NYK": {
-      "losses": 16,
+      "losses": 17,
       "wins": 17
     },
     "OKC": {
       "losses": 14,
-      "wins": 19
+      "wins": 20
     },
     "ORL": {
       "losses": 15,
-      "wins": 17
+      "wins": 18
     },
     "PHI": {
       "losses": 12,
@@ -362,19 +362,19 @@
     },
     "PHX": {
       "losses": 16,
-      "wins": 17
+      "wins": 18
     },
     "POR": {
       "losses": 15,
       "wins": 18
     },
     "SAC": {
-      "losses": 27,
+      "losses": 28,
       "wins": 4
     },
     "SAS": {
       "losses": 7,
-      "wins": 29
+      "wins": 30
     },
     "TOR": {
       "losses": 19,
